@@ -6,7 +6,7 @@ step: plain HTML, CSS and JavaScript.
 | Page | Path |
 | --- | --- |
 | All games | `/` |
-| One game | `/<game-id>/` (go, four-in-a-row, reversi, chess, gomoku, shogi, chinese-chess, nine-mens-morris, dots-and-boxes, mancala, checkers, janggi, international-draughts; planned: backgammon) |
+| One game | `/<game-id>/` (go, four-in-a-row, reversi, chess, gomoku, shogi, chinese-chess, nine-mens-morris, dots-and-boxes, mancala, chinese-checkers, checkers, janggi, international-draughts; planned: backgammon) |
 | Privacy policy (all apps) | `/privacy/` |
 | Support (all apps) | `/support/` |
 

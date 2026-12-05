@@ -411,6 +411,31 @@ window.SITE = {
    }
   },
   {
+   "id": "chinese-checkers",
+   "hub": false,
+   "name": {
+    "en": "Chinese Checkers",
+    "zh-Hans": "跳棋",
+    "zh-Hant": "跳棋",
+    "ja": "ダイヤモンドゲーム",
+    "ko": "다이아몬드 게임"
+   },
+   "tagline": {
+    "en": "Chains of jumps, ladders and a perfect finish.",
+    "zh-Hans": "连跳、搭梯子，还有完美收尾。",
+    "zh-Hant": "連跳、搭梯子，還有完美收尾。",
+    "ja": "連続ジャンプ、はしご、そして完ぺきなゴール。",
+    "ko": "연속 점프, 사다리, 그리고 완벽한 마무리."
+   },
+   "about": {
+    "en": "Chinese Checkers is a race across a six-pointed star. Despite its name it comes from Germany, where it appeared in the 1890s as Stern-Halma, a star-shaped version of the game Halma; the name Chinese Checkers was given to it in America in the 1920s. Each player races ten marbles into the point opposite, stepping into neighbouring holes or jumping over other marbles, and one marble can chain jump after jump across the whole board. People love it because nothing is ever captured, the rules take a minute to learn, and a long chain of jumps never stops being satisfying.",
+    "zh-Hans": "跳棋是一场穿过六角星棋盘的赛跑。虽然英文叫“中国跳棋”，它其实源自德国：19 世纪 90 年代以“星形哈尔马”（Stern-Halma）的名字出现，是哈尔马棋的星形版本；20 世纪 20 年代在美国被取名为 Chinese Checkers。每位玩家要把十颗棋子送进正对面的营地，可以走到相邻的孔，也可以跳过别的棋子，一颗棋子还能一跳接一跳地穿过整个棋盘。人们喜欢它，是因为它从不吃子，规则一分钟就能学会，而一串长长的连跳，怎么跳都让人痛快。",
+    "zh-Hant": "跳棋是一場穿過六角星棋盤的賽跑。雖然英文叫「中國跳棋」，它其實源自德國：19 世紀 90 年代以「星形哈爾馬」（Stern-Halma）的名字出現，是哈爾馬棋的星形版本；20 世紀 20 年代在美國被取名為 Chinese Checkers。每位玩家要把十顆棋子送進正對面的營地，可以走到相鄰的孔，也可以跳過別的棋子，一顆棋子還能一跳接一跳地穿過整個棋盤。人們喜歡它，是因為它從不吃子，規則一分鐘就能學會，而一串長長的連跳，怎麼跳都讓人痛快。",
+    "ja": "ダイヤモンドゲーム（チャイニーズチェッカー）は、六角星の盤を横切る競走です。英語の名前は「中国のチェッカー」ですが、生まれはドイツで、1890年代にハルマというゲームの星形版「シュテルン・ハルマ」として登場し、1920年代のアメリカでChinese Checkersという名前がつきました。それぞれ十個の玉を向かいの陣地へ運び、となりの穴へ進んだり、ほかの玉を跳び越えたりします。一つの玉が盤の端から端まで連続でジャンプしていくこともあります。玉を取ることがなく、ルールは一分で覚えられ、長い連続ジャンプが決まったときの爽快感はいつまでも色あせない。それがこのゲームの魅力です。",
+    "ko": "다이아몬드 게임(중국식 체커)은 육각별 판을 가로지르는 경주입니다. 영어 이름은 '중국 체커'지만 사실 독일에서 태어났습니다. 1890년대에 할마라는 게임의 별 모양 판인 '슈테른 할마'로 등장했고, 1920년대 미국에서 Chinese Checkers라는 이름이 붙었습니다. 각자 구슬 열 개를 맞은편 진영으로 옮기는데, 이웃 구멍으로 한 칸 가거나 다른 구슬을 뛰어넘으며, 구슬 하나가 판 전체를 연속 점프로 가로지르기도 합니다. 구슬을 잡는 일이 없고, 규칙은 1분이면 배우며, 길게 이어지는 연속 점프는 언제 해도 짜릿하다는 점이 사랑받는 이유입니다."
+   }
+  },
+  {
    "id": "checkers",
    "name": {
     "en": "Checkers",
