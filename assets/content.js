@@ -621,6 +621,7 @@ window.SITE = {
      "h": "When data is removed",
      "p": [
       "The service deletes the room when everyone leaves or 14 days after the last change to the room. If nobody joins, the waiting room closes when the code expires. Closing or deleting the app doesn’t make you leave the room.",
+      "Cloudflare’s database recovery system can retain earlier versions for up to 30 days.",
       "Deleting the app removes its local data. You may lose access to your seat. It doesn’t erase backups or the other player’s copy of a completed game."
      ]
     },
@@ -633,9 +634,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "Game Center in older iOS versions",
+     "h": "Game Center in earlier iOS versions",
      "p": [
-      "Some older versions offered games through Game Center. Apple handled those moves and showed the other player your Game Center name. Apple’s privacy policy applies. https://www.apple.com/legal/privacy/"
+      "Some older versions use Apple Game Center for games with friends. If you sign in and play this way, Apple shows your Game Center name to the other player and relays the moves. Apple’s privacy policy applies at https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -696,6 +697,7 @@ window.SITE = {
      "h": "数据何时删除",
      "p": [
       "所有人离开房间时，或房间最后一次发生变化 14 天后，服务会删除房间。如果没有人加入，房间码到期时，等候中的房间就会关闭。关闭或删除应用不等于离开房间。",
+      "Cloudflare 的数据库恢复系统可能会将历史版本保留最多 30 天。",
       "删除应用会清除应用的本机数据，你也可能无法再回到原来的座位。设备备份和对方保存的已完成对局不会因此删除。"
      ]
     },
@@ -710,7 +712,7 @@ window.SITE = {
     {
      "h": "旧版 iOS 应用中的 Game Center",
      "p": [
-      "部分旧版应用曾支持通过 Game Center 与好友对局。Apple 负责传递着法，并向对方显示你的 Game Center 名称。相关信息的处理适用 Apple 的隐私政策。https://www.apple.com/legal/privacy/"
+      "部分旧版本通过 Apple Game Center 让朋友在线对弈。如果你登录并选择这种方式对弈，Apple 会向对方显示你的 Game Center 名称，并传送双方的着法。相关信息由 Apple 按其隐私政策处理，详见 https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -771,6 +773,7 @@ window.SITE = {
      "h": "何時刪除資料",
      "p": [
       "所有人離開房間時，或房間最後一次變動 14 天後，服務會刪除房間。如果沒有人加入，房間代碼到期時，等候中的房間就會關閉。關閉或刪除 App 不等於離開房間。",
+      "Cloudflare 的資料庫復原系統可能會將舊版本保留最多 30 天。",
       "刪除 App 會清除 App 的本機資料，你也可能無法再回到原來的座位。裝置備份和對方儲存的已完成對局不會因此刪除。"
      ]
     },
@@ -785,7 +788,7 @@ window.SITE = {
     {
      "h": "舊版 iOS App 中的 Game Center",
      "p": [
-      "部分舊版 App 曾支援透過 Game Center 與好友對局。Apple 負責傳送雙方的棋步，並向對方顯示你的 Game Center 名稱。相關資料的處理適用 Apple 的隱私權政策。https://www.apple.com/legal/privacy/"
+      "部分舊版本透過 Apple Game Center 讓朋友線上對弈。如果你登入並選擇以這種方式對弈，Apple 會向對方顯示你的 Game Center 名稱，並傳送雙方的著法。相關資料由 Apple 依其隱私權政策處理，詳見 https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -846,6 +849,7 @@ window.SITE = {
      "h": "データの削除",
      "p": [
       "全員が退室したとき、またはルームの最後の変更から14日後に、サービスはルームを削除します。誰も参加しないままコードの期限が切れると、待機中のルームは閉じます。アプリを閉じたり削除したりしても、退室にはなりません。",
+      "Cloudflare のデータベース復旧システムには過去の記録が最長 30 日間残る場合があります。",
       "アプリを削除すると端末上のアプリデータが消え、元の席に戻れなくなることがあります。バックアップや相手が保存した対局履歴は消えません。"
      ]
     },
@@ -860,7 +864,7 @@ window.SITE = {
     {
      "h": "以前の iOS 版の Game Center",
      "p": [
-      "一部の旧バージョンでは Game Center で友だちと対局できました。Apple が指し手をやり取りし、相手に Game Center の名前を表示していました。Apple のプライバシーポリシーが適用されます。https://www.apple.com/legal/privacy/"
+      "一部の旧バージョンでは、友だちとの対局に Apple の Game Center を使います。サインインしてこの方法で対局すると、Apple が相手にあなたの Game Center の名前を表示し、指し手を双方に伝えます。詳しくは Apple のプライバシーポリシーをご覧ください。https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -921,6 +925,7 @@ window.SITE = {
      "h": "자료가 삭제되는 시점",
      "p": [
       "모두 방을 나가거나 방에 마지막으로 변경이 생긴 뒤 14일이 지나면 서비스에서 방을 삭제합니다. 아무도 참여하지 않은 채 코드가 만료되면 대기 중인 방이 닫힙니다. 앱을 닫거나 삭제해도 방에서 나가지는 않습니다.",
+      "Cloudflare의 데이터베이스 복구 시스템에는 이전 버전이 최대 30일 동안 남을 수 있습니다.",
       "앱을 삭제하면 기기에 저장된 앱 자료가 지워져 원래 자리로 돌아가지 못할 수 있습니다. 백업이나 상대가 저장한 대국 기록은 지워지지 않습니다."
      ]
     },
@@ -935,7 +940,7 @@ window.SITE = {
     {
      "h": "이전 iOS 버전의 Game Center",
      "p": [
-      "일부 이전 버전에서는 Game Center로 친구와 대국할 수 있었습니다. Apple에서 대국의 수를 전달하고 상대에게 Game Center 이름을 표시했습니다. Apple의 개인정보 처리방침이 적용됩니다. https://www.apple.com/legal/privacy/"
+      "일부 이전 버전에서는 친구와 대국할 때 Apple Game Center를 사용합니다. 로그인한 뒤 이 방법으로 대국하면 Apple이 상대방에게 내 Game Center 이름을 보여 주고 양쪽이 둔 수를 전달합니다. 자세한 내용은 Apple 개인정보 처리방침을 참고하세요. https://www.apple.com/legal/privacy/"
      ]
     },
     {
