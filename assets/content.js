@@ -552,11 +552,11 @@ window.SITE = {
    "ko": "내 수준에 맞는 상대와 두고, 실력이 늘면 단계를 올릴 수 있습니다."
   },
   {
-   "en": "Get hints and a coach's feedback while you play.",
-   "zh-Hans": "对局中随时获得提示和教练的点评。",
-   "zh-Hant": "對局中隨時獲得提示和教練的講評。",
-   "ja": "対局中にヒントやコーチのアドバイスを受けられます。",
-   "ko": "대국 중에 힌트와 코치의 피드백을 받을 수 있습니다."
+   "en": "Get hints and coaching in practice games against the computer.",
+   "zh-Hans": "和电脑练习时，可以获得提示和教练的点评。",
+   "zh-Hant": "和電腦練習時，可以獲得提示和教練的講評。",
+   "ja": "コンピュータとの練習対局では、ヒントやコーチのアドバイスを受けられます。",
+   "ko": "컴퓨터와 연습 대국을 할 때 힌트와 코치의 조언을 받을 수 있습니다."
   },
   {
    "en": "Review your games to see which moves mattered and what was better.",
@@ -566,11 +566,11 @@ window.SITE = {
    "ko": "대국을 복기하며 승부를 가른 수와 더 좋은 수를 확인할 수 있습니다."
   },
   {
-   "en": "Play a friend on the same device.",
-   "zh-Hans": "在同一台设备上与朋友对战。",
-   "zh-Hant": "在同一台裝置上與朋友對戰。",
-   "ja": "1台の端末で友だちと対局できます。",
-   "ko": "한 기기에서 친구와 대국할 수 있습니다."
+   "en": "Play a friend on one device or use an online room where available.",
+   "zh-Hans": "在同一台设备上与朋友对局，或在支持在线房间的版本中远程对局。",
+   "zh-Hant": "在同一台裝置上與朋友對局，或在支援線上房間的版本中遠端對局。",
+   "ja": "1台の端末で友だちと対局できます。対応版ではオンラインのルームでも遊べます。",
+   "ko": "한 기기에서 친구와 대국할 수 있습니다. 지원하는 버전에서는 온라인 방에서도 대국할 수 있습니다."
   }
  ],
  "privacy": {
@@ -597,9 +597,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "Play and coaching on your device",
+     "h": "Local games and your device",
      "p": [
-      "Local games, history, lesson progress and settings stay on your device. The coach analyzes moves there, including when you review an online game. Your device backup may include app data under Apple’s or Google’s backup settings."
+      "The coach analyzes moves on your device. The app does not upload games for analysis. Your settings, lesson progress and history stay on your device. History can include completed online games.",
+      "In Shogi Coach, deleting a game from History also removes its saved review. Removing the app and its data clears local records. Device backups may contain copies, which you can manage through Apple or Google."
      ]
     },
     {
@@ -632,9 +633,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "Earlier iOS versions",
+     "h": "Game Center in older iOS versions",
      "p": [
-      "Some older versions used Apple Game Center for friend games. If you signed in and played, Apple showed your Game Center name to your opponent and relayed the moves. Apple’s privacy policy is at https://www.apple.com/legal/privacy/"
+      "Some older versions offered games through Game Center. Apple handled those moves and showed the other player your Game Center name. Apple’s privacy policy applies. https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -644,9 +645,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "Links and contact",
+     "h": "Support and sharing",
      "p": [
-      "Stores, Facebook and email services have their own privacy policies. If you email us, we receive your address and what you send so we can reply. The app can fill in the app name, version and operating system in the subject. You can edit it before sending."
+      "When you email us, we receive your email address, message and any attachments. We use them to answer your request. The app can fill in the app name, version and operating system in the subject. You can edit the email before sending it.",
+      "If you share an invitation or file, the app and recipients you choose receive what you share. Email, Facebook, app stores and other services you open have their own privacy practices."
      ]
     },
     {
@@ -658,8 +660,7 @@ window.SITE = {
     {
      "h": "Contact",
      "p": [
-      "Questions about privacy? Email us at utoappia@gmail.com.",
-      "If you choose to email us, we receive your email address and the contents of your message so we can reply. You can contact us to request deletion of your message."
+      "For privacy questions or to request deletion of a support message, email utoappia@gmail.com."
      ]
     }
    ],
@@ -671,9 +672,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "本机对局和指导",
+     "h": "本地对局和设备上的数据",
      "p": [
-      "本机对局、历史记录、课程进度和设置都保存在设备上。教练在本机分析着法，复盘在线对局时也是如此。设备备份可能包含这些数据，具体取决于 Apple 或 Google 的备份设置。"
+      "教练直接在你的设备上分析棋步。应用不会上传对局供服务器分析。设置、课程进度和历史记录均保存在设备上。历史记录也可能包括已完成的在线对局。",
+      "从《将棋教练》的“历史”中删除对局时，对应的复盘记录也会一并删除。移除应用及其数据会清除本地记录。设备备份中可能还有副本，你可以通过 Apple 或 Google 管理这些备份。"
      ]
     },
     {
@@ -706,9 +708,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "早期 iOS 版本",
+     "h": "旧版 iOS 应用中的 Game Center",
      "p": [
-      "部分旧版本通过 Apple Game Center 与好友对战。登录并对战时，Apple 会向对方显示你的 Game Center 名称并传递着法。Apple 的隐私政策见 https://www.apple.com/legal/privacy/"
+      "部分旧版应用曾支持通过 Game Center 与好友对局。Apple 负责传递着法，并向对方显示你的 Game Center 名称。相关信息的处理适用 Apple 的隐私政策。https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -718,9 +720,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "链接与联系",
+     "h": "支持和分享",
      "p": [
-      "应用商店、Facebook 和电子邮件服务各有自己的隐私政策。你发邮件时，我们会收到发件地址和邮件内容，以便回复。应用可在主题中填入应用名称、版本和操作系统信息，发送前可以修改。"
+      "你发送邮件后，我们会收到你的邮箱地址、正文以及你发送的附件，以便回复。应用可以在邮件主题中填入应用名称、版本和操作系统信息。发送前你可以修改邮件。",
+      "分享邀请或文件时，你选择的应用和收件人会收到分享的内容。邮件服务、Facebook、应用商店等各有自己的隐私政策。"
      ]
     },
     {
@@ -732,8 +735,7 @@ window.SITE = {
     {
      "h": "联系我们",
      "p": [
-      "有关隐私的问题？请发送电子邮件至 utoappia@gmail.com。",
-      "如果你发邮件给我们，我们会收到你的邮箱地址和邮件内容，以便回复。你可以联系我们，要求删除邮件。"
+      "如有隐私问题，或想申请删除发给客服的邮件，请发邮件至 utoappia@gmail.com。"
      ]
     }
    ],
@@ -745,9 +747,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "本機對局與指導",
+     "h": "本機對局和裝置上的資料",
      "p": [
-      "本機對局、歷史紀錄、課程進度和設定都儲存在裝置上。教練在裝置上分析棋步，複盤線上對局時也是如此。裝置備份可能包含這些資料，實際情況取決於 Apple 或 Google 的備份設定。"
+      "教練會直接在你的裝置上分析棋步。App 不會上傳對局供伺服器分析。設定、課程進度和歷史紀錄都儲存在裝置上。歷史紀錄也可能包括已完成的線上對局。",
+      "從《將棋教練》的「紀錄」刪除對局時，對應的複盤紀錄也會一併刪除。移除 App 及其資料會清除本機紀錄。裝置備份中可能還有副本，你可以透過 Apple 或 Google 管理這些備份。"
      ]
     },
     {
@@ -780,9 +783,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "早期 iOS 版本",
+     "h": "舊版 iOS App 中的 Game Center",
      "p": [
-      "部分舊版本透過 Apple Game Center 與好友對戰。登入並對戰時，Apple 會向對方顯示你的 Game Center 名稱並傳遞棋步。Apple 的隱私權政策請見 https://www.apple.com/legal/privacy/"
+      "部分舊版 App 曾支援透過 Game Center 與好友對局。Apple 負責傳送雙方的棋步，並向對方顯示你的 Game Center 名稱。相關資料的處理適用 Apple 的隱私權政策。https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -792,9 +795,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "連結與聯絡方式",
+     "h": "支援和分享",
      "p": [
-      "應用程式商店、Facebook 和電子郵件服務各有自己的隱私權政策。你寄信時，我們會收到寄件地址和信件內容，以便回覆。App 可在主旨中填入 App 名稱、版本與作業系統資訊，寄出前可以修改。"
+      "你寄出電子郵件後，我們會收到你的電子郵件地址、內文和你寄送的附件，以便回覆。App 可以在郵件主旨中填入 App 名稱、版本和作業系統資訊。寄出前你可以修改郵件。",
+      "分享邀請或檔案時，你選擇的 App 和收件人會收到分享的內容。電子郵件服務、Facebook、App 商店等各有自己的隱私權政策。"
      ]
     },
     {
@@ -806,8 +810,7 @@ window.SITE = {
     {
      "h": "聯絡我們",
      "p": [
-      "有關隱私的問題？請寄電子郵件至 utoappia@gmail.com。",
-      "你寄信給我們時，我們會收到你的電子郵件地址和信件內容，以便回覆。你可以聯絡我們，要求刪除信件。"
+      "如有隱私權問題，或想申請刪除寄給客服的郵件，請來信 utoappia@gmail.com。"
      ]
     }
    ],
@@ -819,9 +822,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "端末での対局とコーチの分析",
+     "h": "端末での対局とデータ",
      "p": [
-      "端末上での対局、対局履歴、レッスンの進み具合、設定は端末に保存されます。オンライン対局の振り返りも含め、コーチは端末上で手を分析します。Apple や Google のバックアップ設定によっては、これらのデータが端末のバックアップに含まれることがあります。"
+      "コーチは端末上で指し手を分析します。分析のために対局をアップロードすることはありません。設定、レッスンの進み具合、対局履歴は端末に保存されます。決着がついたオンライン対局も履歴に残ります。",
+      "将棋コーチで「履歴」から対局を削除すると、保存したその対局の分析も消えます。アプリとそのデータを削除すると、端末上の記録が消えます。端末のバックアップにコピーが残る場合があります。バックアップは Apple や Google の設定で管理できます。"
      ]
     },
     {
@@ -854,9 +858,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "以前の iOS 版",
+     "h": "以前の iOS 版の Game Center",
      "p": [
-      "以前の一部のバージョンでは、友だちとの対局に Apple の Game Center を使っていました。サインインして対局すると、Apple が相手に Game Center の名前を表示し、双方の手を中継していました。Apple のプライバシーポリシーはこちらです。 https://www.apple.com/legal/privacy/"
+      "一部の旧バージョンでは Game Center で友だちと対局できました。Apple が指し手をやり取りし、相手に Game Center の名前を表示していました。Apple のプライバシーポリシーが適用されます。https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -866,9 +870,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "リンクとお問い合わせ",
+     "h": "お問い合わせと共有",
      "p": [
-      "各ストア、Facebook、メールサービスにはそれぞれのプライバシーポリシーがあります。メールを送ると、返信のために送信元アドレスと内容が私たちに届きます。アプリが件名に入力するアプリ名、バージョン、OS 情報は送信前に編集できます。"
+      "メールでお問い合わせいただくと、返信のために送信元アドレス、本文、添付ファイルを受け取ります。アプリからメールを作ると、件名にアプリ名、バージョン、OS の情報が入ることがあります。送信前に編集できます。",
+      "招待やファイルを共有すると、選んだアプリや相手にその内容が渡ります。メール、Facebook、アプリストアなどには、それぞれのプライバシーポリシーがあります。"
      ]
     },
     {
@@ -880,8 +885,7 @@ window.SITE = {
     {
      "h": "お問い合わせ",
      "p": [
-      "プライバシーに関するご質問は utoappia@gmail.com までメールでお寄せください。",
-      "メールでお問い合わせいただくと、返信のためにメールアドレスと本文を受け取ります。メールの削除をご希望の場合はご連絡ください。"
+      "プライバシーに関するご質問やお問い合わせメールの削除のご依頼は、utoappia@gmail.com までご連絡ください。"
      ]
     }
    ],
@@ -893,9 +897,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "기기에서 하는 대국과 코칭",
+     "h": "기기에서 하는 대국과 저장 데이터",
      "p": [
-      "기기에서 진행한 대국, 대국 기록, 수업 진도와 설정은 기기에 저장됩니다. 코치는 온라인 대국을 복기할 때도 기기에서 수를 분석합니다. Apple 또는 Google의 백업 설정에 따라 이 자료가 기기 백업에 포함될 수 있습니다."
+      "코치는 기기에서 수를 분석합니다. 분석을 위해 대국을 서버에 올리지 않습니다. 설정, 수업 진도, 대국 기록은 기기에 저장됩니다. 결과가 나온 온라인 대국도 기록에 남습니다.",
+      "쇼기 코치의 ‘대국 기록’에서 대국을 삭제하면 저장된 복기 내용도 삭제됩니다. 앱과 앱 데이터를 삭제하면 기기의 기록이 지워집니다. 기기 백업에 사본이 남아 있을 수 있습니다. 백업은 Apple 또는 Google 설정에서 관리할 수 있습니다."
      ]
     },
     {
@@ -928,9 +933,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "이전 iOS 버전",
+     "h": "이전 iOS 버전의 Game Center",
      "p": [
-      "일부 이전 버전에서는 친구와 대국할 때 Apple Game Center를 사용했습니다. 로그인한 뒤 대국하면 Apple이 상대에게 Game Center 이름을 보여 주고 양쪽이 둔 수를 전달했습니다. Apple의 개인정보 처리방침은 다음 링크에서 확인할 수 있습니다. https://www.apple.com/legal/privacy/"
+      "일부 이전 버전에서는 Game Center로 친구와 대국할 수 있었습니다. Apple에서 대국의 수를 전달하고 상대에게 Game Center 이름을 표시했습니다. Apple의 개인정보 처리방침이 적용됩니다. https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -940,9 +945,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "링크와 문의",
+     "h": "문의와 공유",
      "p": [
-      "각 스토어, Facebook과 이메일 서비스에는 별도의 개인정보 처리방침이 있습니다. 이메일을 보내면 답변에 필요한 발신 주소와 보낸 내용이 저희에게 전달됩니다. 앱이 메일 제목에 넣은 앱 이름, 버전, 운영체제 정보는 보내기 전에 수정할 수 있습니다."
+      "이메일을 보내시면 답변을 위해 발신 주소와 보내신 내용, 첨부 파일을 받습니다. 앱에서 메일 제목에 앱 이름, 버전, 운영체제 정보를 미리 채울 수 있습니다. 보내기 전에 수정할 수 있습니다.",
+      "초대나 파일을 공유하면 선택한 앱과 상대방에게 그 내용이 전달됩니다. 이메일 서비스, Facebook, 앱 스토어 등에는 각 서비스의 개인정보 처리방침이 적용됩니다."
      ]
     },
     {
@@ -954,8 +960,7 @@ window.SITE = {
     {
      "h": "문의",
      "p": [
-      "개인정보 관련 문의는 utoappia@gmail.com로 이메일을 보내 주세요.",
-      "이메일로 문의하시면 답변을 위해 이메일 주소와 메시지 내용을 받습니다. 이메일 삭제를 원하시면 저희에게 요청해 주세요."
+      "개인정보에 관해 궁금한 점이 있거나 문의 메일 삭제를 요청하려면 utoappia@gmail.com 으로 연락해 주세요."
      ]
     }
    ]
@@ -986,9 +991,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "Restore a purchase",
+     "h": "Restoring a purchase",
      "p": [
-      "Open the same app and use the same store account you used to buy the content. In Settings, tap Restore purchase. This restores access to purchased content only."
+      "Use the same app and store account you used for the purchase. Choose Restore purchase in the game’s Settings or on the purchase screen. Restoring a purchase unlocks content. It does not restore game history or lesson progress."
      ]
     },
     {
@@ -1007,7 +1012,7 @@ window.SITE = {
     {
      "h": "Privacy",
      "p": [
-      "Learn what stays on your device, what your friend sees and how our Cloudflare-hosted room service handles game data."
+      "Online rooms are optional. Read our privacy policy to learn what stays on your device and what the room service receives."
      ],
      "link": "privacy/"
     }
@@ -1030,7 +1035,7 @@ window.SITE = {
     {
      "h": "恢复购买",
      "p": [
-      "打开原来购买内容的应用，使用购买时的商店账号，在“设置”中点击“恢复购买”。这只会恢复已购内容的使用权限。"
+      "请使用购买时的应用和商店账号。在游戏的“设置”或购买页面选择“恢复购买”。这会重新解锁已购内容，但不会恢复对局历史或课程进度。"
      ]
     },
     {
@@ -1049,7 +1054,7 @@ window.SITE = {
     {
      "h": "隐私",
      "p": [
-      "了解哪些数据保存在本机、好友能看到什么，以及我们托管在 Cloudflare 上的房间服务如何处理对局数据。"
+      "在线房间是可选功能。请阅读隐私政策，了解哪些数据留在设备上，以及房间服务会收到哪些信息。"
      ],
      "link": "privacy/"
     }
@@ -1072,7 +1077,7 @@ window.SITE = {
     {
      "h": "回復購買",
      "p": [
-      "開啟原來購買內容的 App，使用購買時的商店帳號，在「設定」中點選「回復購買」。這只會回復已購內容的使用權限。"
+      "請使用購買時的 App 和商店帳號。在遊戲的「設定」或購買頁面選擇「回復購買」。這會重新解鎖已購內容，但不會回復對局歷史或課程進度。"
      ]
     },
     {
@@ -1089,9 +1094,9 @@ window.SITE = {
      ]
     },
     {
-     "h": "隱私權",
+     "h": "隱私",
      "p": [
-      "瞭解哪些資料儲存在本機、好友能看到什麼，以及我們託管在 Cloudflare 的房間服務如何處理對局資料。"
+      "線上房間是可選功能。請閱讀隱私權政策，了解哪些資料留在裝置上，以及房間服務會收到哪些資訊。"
      ],
      "link": "privacy/"
     }
@@ -1114,7 +1119,7 @@ window.SITE = {
     {
      "h": "購入の復元",
      "p": [
-      "購入したときと同じストアアカウントで同じアプリを開き、「設定」で「購入を復元」をタップしてください。復元できるのは購入したコンテンツの利用権です。"
+      "購入したときと同じアプリとストアのアカウントを使ってください。ゲームの「設定」または購入画面で「購入を復元」を選ぶと、購入したコンテンツが使えるようになります。対局履歴やレッスンの進み具合は復元されません。"
      ]
     },
     {
@@ -1133,7 +1138,7 @@ window.SITE = {
     {
      "h": "プライバシー",
      "p": [
-      "端末に保存される情報、相手に見える情報、Cloudflare 上のルームサービスでの対局データの扱いをご確認いただけます。"
+      "オンラインのルームは希望する場合だけ使えます。端末に残るデータやルームのサービスに送る情報については、プライバシーポリシーをご覧ください。"
      ],
      "link": "privacy/"
     }
@@ -1156,7 +1161,7 @@ window.SITE = {
     {
      "h": "구매 복원",
      "p": [
-      "구매할 때와 같은 스토어 계정으로 같은 앱을 열고 ‘설정’에서 ‘구매 복원’을 누르세요. 구매한 콘텐츠의 이용 권한만 복원됩니다."
+      "구매할 때 사용한 앱과 스토어 계정으로 게임의 ‘설정’ 또는 구매 화면에서 ‘구매 복원’을 선택하세요. 구매한 콘텐츠가 다시 열립니다. 대국 기록이나 수업 진도는 복원되지 않습니다."
      ]
     },
     {
@@ -1175,7 +1180,7 @@ window.SITE = {
     {
      "h": "개인정보",
      "p": [
-      "기기에 저장되는 정보와 친구에게 보이는 정보, Cloudflare에서 운영하는 방 서비스가 대국 자료를 처리하는 방법을 확인하세요."
+      "온라인 방은 원하는 경우에만 이용합니다. 어떤 정보가 기기에 남고 어떤 정보가 방 서비스로 전송되는지 개인정보 처리방침에서 확인하세요."
      ],
      "link": "privacy/"
     }
