@@ -592,7 +592,7 @@ window.SITE = {
    "en": [
     {
      "p": [
-      "This policy explains how Utoappia handles data in the Board Game Coach apps listed here, including Mancala Coach on Android and Board Game Coach on iOS.",
+      "This policy explains how Utoappia handles data in the Board Game Coach apps listed here, including Mancala Coach on Android and Board Game Coach on iOS. Features vary by game, version and region.",
       "You can play without an account. Our apps have no ads, analytics or tracking. We do not sell personal information. The coach analyzes moves on your device."
      ]
     },
@@ -629,8 +629,13 @@ window.SITE = {
      "h": "Downloads and purchases",
      "p": [
       "On iOS, the Board Game Coach app may download game files from Apple. If that fails, it can request the files from our backup on Cloudflare R2. The download provider receives the file request and your IP address.",
-      "The App Store or Google Play processes payments. The app checks purchases with the store and saves the unlock status on your device. We don’t receive your payment details.",
       "Read-aloud features pass lesson text to the speech service selected on your device. Some voices may need a network connection. The app does not record your voice."
+     ]
+    },
+    {
+     "h": "In-app purchases",
+     "p": [
+      "Apple or Google processes payments. The app checks the product and purchase status with the store and saves the unlock on your device. We do not receive your payment card details."
      ]
     },
     {
@@ -668,7 +673,7 @@ window.SITE = {
    "zh-Hans": [
     {
      "p": [
-      "本政策说明 Utoappia 如何处理本站列出的棋盘教练应用中的数据，包括 Android 版 Mancala Coach 和 iOS 版棋盘教练。",
+      "本政策说明 Utoappia 如何处理本站列出的棋盘教练应用中的数据，包括 Android 版 Mancala Coach 和 iOS 版棋盘教练。功能因游戏、版本和地区而异。",
       "无需注册账号即可玩游戏。应用没有广告、数据分析或跟踪功能。我们不出售个人信息。教练在你的设备上分析走法。"
      ]
     },
@@ -705,8 +710,13 @@ window.SITE = {
      "h": "下载和购买",
      "p": [
       "iOS 版 Board Game Coach 合集应用可能从 Apple 下载游戏文件。如果下载失败，应用可以改从我们设在 Cloudflare R2 的备用站点下载。提供下载的服务会收到文件请求和你的 IP 地址。",
-      "App Store 或 Google Play 负责处理付款。应用会向商店核对购买情况，并在设备上保存解锁状态。我们不会收到你的付款信息。",
       "朗读功能会把课程文字交给你在设备上选择的语音服务。有些声音可能需要联网。应用不会录制你的声音。"
+     ]
+    },
+    {
+     "h": "应用内购买",
+     "p": [
+      "Apple 或 Google 负责处理付款。应用向商店查询商品和购买状态，并在设备上保存解锁状态。我们不会收到你的支付卡信息。"
      ]
     },
     {
@@ -744,7 +754,7 @@ window.SITE = {
    "zh-Hant": [
     {
      "p": [
-      "本政策說明 Utoappia 如何處理本站列出的棋盤教練 App 中的資料，包括 Android 版 Mancala Coach 和 iOS 版棋盤教練。",
+      "本政策說明 Utoappia 如何處理本站列出的棋盤教練 App 中的資料，包括 Android 版 Mancala Coach 和 iOS 版棋盤教練。功能因遊戲、版本和地區而異。",
       "不必註冊帳號就能玩遊戲。App 沒有廣告、數據分析或追蹤功能。我們不出售個人資料。教練在你的裝置上分析走法。"
      ]
     },
@@ -781,8 +791,13 @@ window.SITE = {
      "h": "下載與購買",
      "p": [
       "iOS 版 Board Game Coach 合集 App 可能會從 Apple 下載遊戲檔案。若下載失敗，App 可改從我們設在 Cloudflare R2 的備用站點下載。提供下載的服務會收到檔案請求和你的 IP 位址。",
-      "App Store 或 Google Play 負責處理付款。App 會向商店核對購買情形，並在裝置上儲存解鎖狀態。我們不會收到你的付款資料。",
       "朗讀功能會把課程文字交給你在裝置上選擇的語音服務。有些聲音可能需要連上網路。App 不會錄下你的聲音。"
+     ]
+    },
+    {
+     "h": "App 內購買",
+     "p": [
+      "Apple 或 Google 負責處理付款。App 會向商店查詢商品和購買狀態，並在裝置上儲存解鎖狀態。我們不會收到你的付款卡資料。"
      ]
     },
     {
@@ -820,7 +835,7 @@ window.SITE = {
    "ja": [
     {
      "p": [
-      "このポリシーは、Android 版 Mancala Coach や iOS 版 Board Game Coach をはじめ、当サイトに掲載しているアプリで Utoappia がデータをどのように扱うかを説明します。",
+      "このポリシーは、Android 版 Mancala Coach や iOS 版 Board Game Coach をはじめ、当サイトに掲載しているアプリで Utoappia がデータをどのように扱うかを説明します。利用できる機能はゲーム、バージョン、地域によって異なります。",
       "アカウントなしで遊べます。広告、利用状況の分析、トラッキングはありません。個人情報の販売も行いません。コーチは端末上で指し手を分析します。"
      ]
     },
@@ -857,8 +872,13 @@ window.SITE = {
      "h": "ダウンロードと購入",
      "p": [
       "iOS の総合アプリ Board Game Coach では、ゲームに必要なファイルを Apple からダウンロードすることがあります。失敗した場合は、私たちが Cloudflare R2 に置いた予備のファイルを取得できます。配信元にはファイルのリクエストと IP アドレスが伝わります。",
-      "決済は App Store または Google Play が行います。アプリはストアに購入状況を確認し、コンテンツの利用可否を端末に保存します。私たちがお支払い情報を受け取ることはありません。",
       "読み上げ機能はレッスンの文章を端末で選んだ音声サービスに渡します。音声によってはインターネット接続が必要です。アプリが声を録音することはありません。"
+     ]
+    },
+    {
+     "h": "App 内課金",
+     "p": [
+      "決済は Apple または Google が処理します。アプリはストアに商品と購入状況を確認し、解放状況を端末に保存します。当社が決済用のカード情報を受け取ることはありません。"
      ]
     },
     {
@@ -896,7 +916,7 @@ window.SITE = {
    "ko": [
     {
      "p": [
-      "이 정책은 Android용 Mancala Coach와 iOS용 Board Game Coach를 비롯하여 이 사이트에 소개된 앱에서 Utoappia가 데이터를 처리하는 방법을 설명합니다.",
+      "이 정책은 Android용 Mancala Coach와 iOS용 Board Game Coach를 비롯하여 이 사이트에 소개된 앱에서 Utoappia가 데이터를 처리하는 방법을 설명합니다. 제공되는 기능은 게임, 버전, 지역에 따라 다릅니다.",
       "계정 없이 게임을 즐길 수 있습니다. 앱에 광고, 이용 분석, 추적 기능이 없으며 개인 정보를 판매하지 않습니다. 코치는 기기에서 수를 분석합니다."
      ]
     },
@@ -933,8 +953,13 @@ window.SITE = {
      "h": "다운로드와 구매",
      "p": [
       "iOS 통합 앱인 Board Game Coach는 게임 파일을 Apple에서 내려받을 수 있습니다. 다운로드에 실패하면 저희가 Cloudflare R2에 둔 예비 파일을 받을 수 있습니다. 파일 제공자는 파일 요청과 IP 주소를 받습니다.",
-      "결제는 App Store 또는 Google Play가 처리합니다. 앱은 스토어에서 구매 내역을 확인하고 콘텐츠 잠금 해제 여부를 기기에 저장합니다. 저희는 결제 정보를 받지 않습니다.",
       "읽어 주기 기능은 수업 내용을 기기에서 선택한 음성 서비스로 전달합니다. 일부 음성에는 인터넷 연결이 필요할 수 있습니다. 앱은 사용자의 목소리를 녹음하지 않습니다."
+     ]
+    },
+    {
+     "h": "앱 내 구입",
+     "p": [
+      "Apple 또는 Google이 결제를 처리합니다. 앱은 스토어에서 상품 및 구매 상태를 확인하고 기기에 잠금 해제 상태를 저장합니다. 저희는 결제 카드 정보를 받지 않습니다."
      ]
     },
     {
