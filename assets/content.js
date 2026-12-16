@@ -592,8 +592,8 @@ window.SITE = {
    "en": [
     {
      "p": [
-      "This policy explains how Utoappia handles data in the Board Game Coach apps listed here, including Mancala Coach on Android and Board Game Coach on iOS. Features vary by game, version and region.",
-      "You can play without an account. Our apps have no ads, analytics or tracking. We do not sell personal information. The coach analyzes moves on your device."
+      "This policy explains how Utoappia handles data in Board Game Coach on iOS and the individual games listed here for iOS and Android, including Mancala Coach, Chinese Checkers Coach and Shogi Coach. Features vary by game, version and region.",
+      "You can play and learn without an account. Our apps have no ads, analytics or tracking. We do not sell personal information."
      ]
     },
     {
@@ -626,10 +626,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "Downloads and purchases",
+     "h": "Game downloads and speech",
      "p": [
-      "On iOS, the Board Game Coach app may download game files from Apple. If that fails, it can request the files from our backup on Cloudflare R2. The download provider receives the file request and your IP address.",
-      "Read-aloud features pass lesson text to the speech service selected on your device. Some voices may need a network connection. The app does not record your voice."
+      "The iOS hub may download game files from Apple or our backup service on Cloudflare. The provider receives the file request and your IP address. For read-aloud features, your device’s speech service receives the text of the lesson or video. How it processes the text depends on your device and chosen voice.",
+      "Some voices may need a network connection. The app does not record your voice."
      ]
     },
     {
@@ -654,7 +654,8 @@ window.SITE = {
      "h": "Support and sharing",
      "p": [
       "When you email us, we receive your email address, message and any attachments. We use them to answer your request. The app can fill in the app name, version and operating system in the subject. You can edit the email before sending it.",
-      "If you share an invitation or file, the app and recipients you choose receive what you share. Email, Facebook, app stores and other services you open have their own privacy practices."
+      "If you share an invitation or file, the app and recipients you choose receive what you share. Email, Facebook, app stores and other services you open have their own privacy practices.",
+      "On iOS, Apple may also display a store page inside the app."
      ]
     },
     {
@@ -673,8 +674,8 @@ window.SITE = {
    "zh-Hans": [
     {
      "p": [
-      "本政策说明 Utoappia 如何处理本站列出的棋盘教练应用中的数据，包括 Android 版 Mancala Coach 和 iOS 版棋盘教练。功能因游戏、版本和地区而异。",
-      "无需注册账号即可玩游戏。应用没有广告、数据分析或跟踪功能。我们不出售个人信息。教练在你的设备上分析走法。"
+      "本政策说明 Utoappia 如何在 iOS 版 Board Game Coach 以及本站列出的 iOS 和 Android 单款游戏中处理数据，包括 Mancala Coach、Chinese Checkers Coach 和 Shogi Coach。功能因游戏、版本和地区而异。",
+      "无需注册账号即可学习和玩游戏。应用没有广告，不分析或跟踪用户行为，也不出售个人信息。"
      ]
     },
     {
@@ -707,10 +708,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "下载和购买",
+     "h": "游戏下载和朗读",
      "p": [
-      "iOS 版 Board Game Coach 合集应用可能从 Apple 下载游戏文件。如果下载失败，应用可以改从我们设在 Cloudflare R2 的备用站点下载。提供下载的服务会收到文件请求和你的 IP 地址。",
-      "朗读功能会把课程文字交给你在设备上选择的语音服务。有些声音可能需要联网。应用不会录制你的声音。"
+      "iOS 合集应用可能会从 Apple 或我们在 Cloudflare 上的备用服务下载游戏文件。服务提供方会收到文件请求和你的 IP 地址。朗读时，设备的语音服务会收到课程或视频的文本。处理方式取决于设备和所选语音。",
+      "部分语音可能需要联网。应用不会录下你的声音。"
      ]
     },
     {
@@ -735,7 +736,8 @@ window.SITE = {
      "h": "支持和分享",
      "p": [
       "你发送邮件后，我们会收到你的邮箱地址、正文以及你发送的附件，以便回复。应用可以在邮件主题中填入应用名称、版本和操作系统信息。发送前你可以修改邮件。",
-      "分享邀请或文件时，你选择的应用和收件人会收到分享的内容。邮件服务、Facebook、应用商店等各有自己的隐私政策。"
+      "分享邀请或文件时，你选择的应用和收件人会收到分享的内容。邮件服务、Facebook、应用商店等各有自己的隐私政策。",
+      "在 iOS 上，Apple 也可能在应用内显示 App Store 页面。"
      ]
     },
     {
@@ -754,8 +756,8 @@ window.SITE = {
    "zh-Hant": [
     {
      "p": [
-      "本政策說明 Utoappia 如何處理本站列出的棋盤教練 App 中的資料，包括 Android 版 Mancala Coach 和 iOS 版棋盤教練。功能因遊戲、版本和地區而異。",
-      "不必註冊帳號就能玩遊戲。App 沒有廣告、數據分析或追蹤功能。我們不出售個人資料。教練在你的裝置上分析走法。"
+      "本政策說明 Utoappia 如何在 iOS 版 Board Game Coach 及本站列出的 iOS 和 Android 單款遊戲中處理資料，包括 Mancala Coach、Chinese Checkers Coach 和 Shogi Coach。功能因遊戲、版本和地區而異。",
+      "無須註冊帳號即可學習和玩遊戲。App 沒有廣告，不分析或追蹤使用者行為，也不出售個人資料。"
      ]
     },
     {
@@ -788,10 +790,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "下載與購買",
+     "h": "遊戲下載和朗讀",
      "p": [
-      "iOS 版 Board Game Coach 合集 App 可能會從 Apple 下載遊戲檔案。若下載失敗，App 可改從我們設在 Cloudflare R2 的備用站點下載。提供下載的服務會收到檔案請求和你的 IP 位址。",
-      "朗讀功能會把課程文字交給你在裝置上選擇的語音服務。有些聲音可能需要連上網路。App 不會錄下你的聲音。"
+      "iOS 合集 App 可能會從 Apple 或我們在 Cloudflare 的備援服務下載遊戲檔案。服務提供者會收到檔案請求和你的 IP 位址。朗讀時，裝置的語音服務會收到課程或影片的文字。處理方式取決於裝置和所選語音。",
+      "部分語音可能需要連上網路。App 不會錄下你的聲音。"
      ]
     },
     {
@@ -816,7 +818,8 @@ window.SITE = {
      "h": "支援和分享",
      "p": [
       "你寄出電子郵件後，我們會收到你的電子郵件地址、內文和你寄送的附件，以便回覆。App 可以在郵件主旨中填入 App 名稱、版本和作業系統資訊。寄出前你可以修改郵件。",
-      "分享邀請或檔案時，你選擇的 App 和收件人會收到分享的內容。電子郵件服務、Facebook、App 商店等各有自己的隱私權政策。"
+      "分享邀請或檔案時，你選擇的 App 和收件人會收到分享的內容。電子郵件服務、Facebook、App 商店等各有自己的隱私權政策。",
+      "在 iOS 上，Apple 也可能在 App 內顯示 App Store 頁面。"
      ]
     },
     {
@@ -835,8 +838,8 @@ window.SITE = {
    "ja": [
     {
      "p": [
-      "このポリシーは、Android 版 Mancala Coach や iOS 版 Board Game Coach をはじめ、当サイトに掲載しているアプリで Utoappia がデータをどのように扱うかを説明します。利用できる機能はゲーム、バージョン、地域によって異なります。",
-      "アカウントなしで遊べます。広告、利用状況の分析、トラッキングはありません。個人情報の販売も行いません。コーチは端末上で指し手を分析します。"
+      "このポリシーは、iOS 版 Board Game Coach と、Mancala Coach、Chinese Checkers Coach、Shogi Coach など当サイトに掲載している iOS・Android 向けの各ゲームで、Utoappia がデータをどのように扱うかを説明します。利用できる機能はゲーム、バージョン、地域によって異なります。",
+      "アカウントを作らずに遊んだり学んだりできます。広告の表示、利用者の追跡、アクセス解析、個人情報の販売は行いません。"
      ]
     },
     {
@@ -869,10 +872,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "ダウンロードと購入",
+     "h": "ゲームのダウンロードと読み上げ",
      "p": [
-      "iOS の総合アプリ Board Game Coach では、ゲームに必要なファイルを Apple からダウンロードすることがあります。失敗した場合は、私たちが Cloudflare R2 に置いた予備のファイルを取得できます。配信元にはファイルのリクエストと IP アドレスが伝わります。",
-      "読み上げ機能はレッスンの文章を端末で選んだ音声サービスに渡します。音声によってはインターネット接続が必要です。アプリが声を録音することはありません。"
+      "iOS の総合版では、Apple または Cloudflare 上の予備の配信元からゲームファイルをダウンロードすることがあります。配信元にはファイルのリクエストと IP アドレスが届きます。読み上げの際は端末の音声サービスに教材や動画の文章を渡します。処理方法は端末や選んだ音声によって異なります。",
+      "音声によってはインターネット接続が必要です。アプリが声を録音することはありません。"
      ]
     },
     {
@@ -897,7 +900,8 @@ window.SITE = {
      "h": "お問い合わせと共有",
      "p": [
       "メールでお問い合わせいただくと、返信のために送信元アドレス、本文、添付ファイルを受け取ります。アプリからメールを作ると、件名にアプリ名、バージョン、OS の情報が入ることがあります。送信前に編集できます。",
-      "招待やファイルを共有すると、選んだアプリや相手にその内容が渡ります。メール、Facebook、アプリストアなどには、それぞれのプライバシーポリシーがあります。"
+      "招待やファイルを共有すると、選んだアプリや相手にその内容が渡ります。メール、Facebook、アプリストアなどには、それぞれのプライバシーポリシーがあります。",
+      "iOS では、Apple がアプリ内に App Store のページを表示することもあります。"
      ]
     },
     {
@@ -916,8 +920,8 @@ window.SITE = {
    "ko": [
     {
      "p": [
-      "이 정책은 Android용 Mancala Coach와 iOS용 Board Game Coach를 비롯하여 이 사이트에 소개된 앱에서 Utoappia가 데이터를 처리하는 방법을 설명합니다. 제공되는 기능은 게임, 버전, 지역에 따라 다릅니다.",
-      "계정 없이 게임을 즐길 수 있습니다. 앱에 광고, 이용 분석, 추적 기능이 없으며 개인 정보를 판매하지 않습니다. 코치는 기기에서 수를 분석합니다."
+      "이 방침은 iOS용 Board Game Coach와 Mancala Coach, Chinese Checkers Coach, Shogi Coach 등 이 사이트에 소개된 iOS 및 Android용 개별 게임에서 Utoappia가 데이터를 처리하는 방법을 설명합니다. 제공되는 기능은 게임, 버전, 지역에 따라 다릅니다.",
+      "계정을 만들지 않고도 게임을 즐기고 배울 수 있습니다. 광고를 표시하거나 사용자를 추적하지 않으며, 이용 분석 도구를 쓰거나 개인정보를 판매하지 않습니다."
      ]
     },
     {
@@ -950,10 +954,10 @@ window.SITE = {
      ]
     },
     {
-     "h": "다운로드와 구매",
+     "h": "게임 다운로드와 음성 읽기",
      "p": [
-      "iOS 통합 앱인 Board Game Coach는 게임 파일을 Apple에서 내려받을 수 있습니다. 다운로드에 실패하면 저희가 Cloudflare R2에 둔 예비 파일을 받을 수 있습니다. 파일 제공자는 파일 요청과 IP 주소를 받습니다.",
-      "읽어 주기 기능은 수업 내용을 기기에서 선택한 음성 서비스로 전달합니다. 일부 음성에는 인터넷 연결이 필요할 수 있습니다. 앱은 사용자의 목소리를 녹음하지 않습니다."
+      "iOS 통합 앱은 Apple 또는 Cloudflare에 있는 저희 예비 서버에서 게임 파일을 내려받을 수 있습니다. 파일 제공자는 다운로드 요청과 IP 주소를 받습니다. 읽어 주기 기능은 수업이나 동영상의 글을 기기 음성 서비스로 보냅니다. 처리 방식은 기기와 선택한 목소리에 따라 달라집니다.",
+      "일부 음성에는 인터넷 연결이 필요할 수 있습니다. 앱은 사용자의 목소리를 녹음하지 않습니다."
      ]
     },
     {
@@ -978,7 +982,8 @@ window.SITE = {
      "h": "문의와 공유",
      "p": [
       "이메일을 보내시면 답변을 위해 발신 주소와 보내신 내용, 첨부 파일을 받습니다. 앱에서 메일 제목에 앱 이름, 버전, 운영체제 정보를 미리 채울 수 있습니다. 보내기 전에 수정할 수 있습니다.",
-      "초대나 파일을 공유하면 선택한 앱과 상대방에게 그 내용이 전달됩니다. 이메일 서비스, Facebook, 앱 스토어 등에는 각 서비스의 개인정보 처리방침이 적용됩니다."
+      "초대나 파일을 공유하면 선택한 앱과 상대방에게 그 내용이 전달됩니다. 이메일 서비스, Facebook, 앱 스토어 등에는 각 서비스의 개인정보 처리방침이 적용됩니다.",
+      "iOS에서는 Apple이 앱 안에 App Store 페이지를 표시할 수도 있습니다."
      ]
     },
     {
