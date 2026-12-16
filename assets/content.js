@@ -592,7 +592,8 @@ window.SITE = {
    "en": [
     {
      "p": [
-      "This policy covers the Board Game Coach apps listed here for iOS and Android. You don’t need an app account to play. Our apps have no ads, analytics or tracking. We don’t sell personal information."
+      "This policy explains how Utoappia handles data in the Board Game Coach apps listed here, including Mancala Coach on Android and Board Game Coach on iOS.",
+      "You can play without an account. Our apps have no ads, analytics or tracking. We do not sell personal information. The coach analyzes moves on your device."
      ]
     },
     {
@@ -626,7 +627,8 @@ window.SITE = {
      "h": "Downloads and purchases",
      "p": [
       "On iOS, the Board Game Coach app may download game files from Apple. If that fails, it can request the files from our backup on Cloudflare R2. The download provider receives the file request and your IP address.",
-      "The App Store or Google Play processes payments. The app checks purchases with the store and saves the unlock status on your device. We don’t receive your payment details."
+      "The App Store or Google Play processes payments. The app checks purchases with the store and saves the unlock status on your device. We don’t receive your payment details.",
+      "Read-aloud features pass lesson text to the speech service selected on your device. Some voices may need a network connection. The app does not record your voice."
      ]
     },
     {
@@ -648,16 +650,24 @@ window.SITE = {
      ]
     },
     {
-     "h": "Questions and updates",
+     "h": "Changes",
      "p": [
-      "For privacy questions or requests about data, email utoappia@gmail.com. We’ll update this page and the date above when the policy changes."
+      "If this policy changes, we will update this page and the date above."
+     ]
+    },
+    {
+     "h": "Contact",
+     "p": [
+      "Questions about privacy? Email us at utoappia@gmail.com.",
+      "If you choose to email us, we receive your email address and the contents of your message so we can reply. You can contact us to request deletion of your message."
      ]
     }
    ],
    "zh-Hans": [
     {
      "p": [
-      "本政策适用于本网站列出的所有 iOS 和 Android 版 Board Game Coach 应用。无需注册应用账号就能玩。应用没有广告，也不进行用户行为分析或跟踪。我们不出售个人信息。"
+      "本政策说明 Utoappia 如何处理本站列出的棋盘教练应用中的数据，包括 Android 版 Mancala Coach 和 iOS 版棋盘教练。",
+      "无需注册账号即可玩游戏。应用没有广告、数据分析或跟踪功能。我们不出售个人信息。教练在你的设备上分析走法。"
      ]
     },
     {
@@ -691,7 +701,8 @@ window.SITE = {
      "h": "下载和购买",
      "p": [
       "iOS 版 Board Game Coach 合集应用可能从 Apple 下载游戏文件。如果下载失败，应用可以改从我们设在 Cloudflare R2 的备用站点下载。提供下载的服务会收到文件请求和你的 IP 地址。",
-      "App Store 或 Google Play 负责处理付款。应用会向商店核对购买情况，并在设备上保存解锁状态。我们不会收到你的付款信息。"
+      "App Store 或 Google Play 负责处理付款。应用会向商店核对购买情况，并在设备上保存解锁状态。我们不会收到你的付款信息。",
+      "朗读功能会把课程文字交给你在设备上选择的语音服务。有些声音可能需要联网。应用不会录制你的声音。"
      ]
     },
     {
@@ -713,16 +724,24 @@ window.SITE = {
      ]
     },
     {
-     "h": "问题与更新",
+     "h": "政策变更",
      "p": [
-      "如有隐私问题或与数据有关的请求，请发邮件至 utoappia@gmail.com。政策有变动时，我们会更新本页和上方日期。"
+      "如果本政策有所变更，我们会更新本页面及上方的日期。"
+     ]
+    },
+    {
+     "h": "联系我们",
+     "p": [
+      "有关隐私的问题？请发送电子邮件至 utoappia@gmail.com。",
+      "如果你发邮件给我们，我们会收到你的邮箱地址和邮件内容，以便回复。你可以联系我们，要求删除邮件。"
      ]
     }
    ],
    "zh-Hant": [
     {
      "p": [
-      "本政策適用於本網站列出的所有 iOS 和 Android 版 Board Game Coach App。無須註冊 App 帳號就能玩。App 沒有廣告，也不會分析或追蹤使用者行為。我們不出售個人資料。"
+      "本政策說明 Utoappia 如何處理本站列出的棋盤教練 App 中的資料，包括 Android 版 Mancala Coach 和 iOS 版棋盤教練。",
+      "不必註冊帳號就能玩遊戲。App 沒有廣告、數據分析或追蹤功能。我們不出售個人資料。教練在你的裝置上分析走法。"
      ]
     },
     {
@@ -756,7 +775,8 @@ window.SITE = {
      "h": "下載與購買",
      "p": [
       "iOS 版 Board Game Coach 合集 App 可能會從 Apple 下載遊戲檔案。若下載失敗，App 可改從我們設在 Cloudflare R2 的備用站點下載。提供下載的服務會收到檔案請求和你的 IP 位址。",
-      "App Store 或 Google Play 負責處理付款。App 會向商店核對購買情形，並在裝置上儲存解鎖狀態。我們不會收到你的付款資料。"
+      "App Store 或 Google Play 負責處理付款。App 會向商店核對購買情形，並在裝置上儲存解鎖狀態。我們不會收到你的付款資料。",
+      "朗讀功能會把課程文字交給你在裝置上選擇的語音服務。有些聲音可能需要連上網路。App 不會錄下你的聲音。"
      ]
     },
     {
@@ -778,16 +798,24 @@ window.SITE = {
      ]
     },
     {
-     "h": "問題與更新",
+     "h": "政策變更",
      "p": [
-      "如有隱私權問題或與資料有關的請求，請寄信至 utoappia@gmail.com。政策有變動時，我們會更新本頁和上方日期。"
+      "如果本政策有所變更，我們會更新本頁面及上方的日期。"
+     ]
+    },
+    {
+     "h": "聯絡我們",
+     "p": [
+      "有關隱私的問題？請寄電子郵件至 utoappia@gmail.com。",
+      "你寄信給我們時，我們會收到你的電子郵件地址和信件內容，以便回覆。你可以聯絡我們，要求刪除信件。"
      ]
     }
    ],
    "ja": [
     {
      "p": [
-      "このポリシーは、当サイトに掲載している iOS 版および Android 版の Board Game Coach 各アプリに適用されます。アプリのアカウントを作らずに遊べます。広告の表示、利用状況の分析、トラッキングは行いません。個人情報を販売することもありません。"
+      "このポリシーは、Android 版 Mancala Coach や iOS 版 Board Game Coach をはじめ、当サイトに掲載しているアプリで Utoappia がデータをどのように扱うかを説明します。",
+      "アカウントなしで遊べます。広告、利用状況の分析、トラッキングはありません。個人情報の販売も行いません。コーチは端末上で指し手を分析します。"
      ]
     },
     {
@@ -821,7 +849,8 @@ window.SITE = {
      "h": "ダウンロードと購入",
      "p": [
       "iOS の総合アプリ Board Game Coach では、ゲームに必要なファイルを Apple からダウンロードすることがあります。失敗した場合は、私たちが Cloudflare R2 に置いた予備のファイルを取得できます。配信元にはファイルのリクエストと IP アドレスが伝わります。",
-      "決済は App Store または Google Play が行います。アプリはストアに購入状況を確認し、コンテンツの利用可否を端末に保存します。私たちがお支払い情報を受け取ることはありません。"
+      "決済は App Store または Google Play が行います。アプリはストアに購入状況を確認し、コンテンツの利用可否を端末に保存します。私たちがお支払い情報を受け取ることはありません。",
+      "読み上げ機能はレッスンの文章を端末で選んだ音声サービスに渡します。音声によってはインターネット接続が必要です。アプリが声を録音することはありません。"
      ]
     },
     {
@@ -843,16 +872,24 @@ window.SITE = {
      ]
     },
     {
-     "h": "ご質問と更新",
+     "h": "ポリシーの変更",
      "p": [
-      "プライバシーに関するご質問やデータについてのご依頼は、utoappia@gmail.com までお寄せください。内容を変更した場合は、このページと上の日付を更新します。"
+      "本ポリシーを変更する場合は、このページと上記の日付を更新します。"
+     ]
+    },
+    {
+     "h": "お問い合わせ",
+     "p": [
+      "プライバシーに関するご質問は utoappia@gmail.com までメールでお寄せください。",
+      "メールでお問い合わせいただくと、返信のためにメールアドレスと本文を受け取ります。メールの削除をご希望の場合はご連絡ください。"
      ]
     }
    ],
    "ko": [
     {
      "p": [
-      "이 방침은 이 사이트에 소개된 모든 iOS 및 Android용 Board Game Coach 앱에 적용됩니다. 앱 계정을 만들지 않고도 이용할 수 있습니다. 앱에는 광고가 없으며 이용 행태를 분석하거나 추적하지 않습니다. 저희는 개인정보를 판매하지 않습니다."
+      "이 정책은 Android용 Mancala Coach와 iOS용 Board Game Coach를 비롯하여 이 사이트에 소개된 앱에서 Utoappia가 데이터를 처리하는 방법을 설명합니다.",
+      "계정 없이 게임을 즐길 수 있습니다. 앱에 광고, 이용 분석, 추적 기능이 없으며 개인 정보를 판매하지 않습니다. 코치는 기기에서 수를 분석합니다."
      ]
     },
     {
@@ -886,7 +923,8 @@ window.SITE = {
      "h": "다운로드와 구매",
      "p": [
       "iOS 통합 앱인 Board Game Coach는 게임 파일을 Apple에서 내려받을 수 있습니다. 다운로드에 실패하면 저희가 Cloudflare R2에 둔 예비 파일을 받을 수 있습니다. 파일 제공자는 파일 요청과 IP 주소를 받습니다.",
-      "결제는 App Store 또는 Google Play가 처리합니다. 앱은 스토어에서 구매 내역을 확인하고 콘텐츠 잠금 해제 여부를 기기에 저장합니다. 저희는 결제 정보를 받지 않습니다."
+      "결제는 App Store 또는 Google Play가 처리합니다. 앱은 스토어에서 구매 내역을 확인하고 콘텐츠 잠금 해제 여부를 기기에 저장합니다. 저희는 결제 정보를 받지 않습니다.",
+      "읽어 주기 기능은 수업 내용을 기기에서 선택한 음성 서비스로 전달합니다. 일부 음성에는 인터넷 연결이 필요할 수 있습니다. 앱은 사용자의 목소리를 녹음하지 않습니다."
      ]
     },
     {
@@ -908,9 +946,16 @@ window.SITE = {
      ]
     },
     {
-     "h": "문의 및 변경 사항",
+     "h": "방침 변경",
      "p": [
-      "개인정보에 관한 질문이나 자료 관련 요청은 utoappia@gmail.com 주소로 보내 주세요. 방침이 바뀌면 이 페이지와 위 날짜를 갱신합니다."
+      "본 방침이 변경되면 이 페이지와 위의 날짜를 업데이트합니다."
+     ]
+    },
+    {
+     "h": "문의",
+     "p": [
+      "개인정보 관련 문의는 utoappia@gmail.com로 이메일을 보내 주세요.",
+      "이메일로 문의하시면 답변을 위해 이메일 주소와 메시지 내용을 받습니다. 이메일 삭제를 원하시면 저희에게 요청해 주세요."
      ]
     }
    ]
