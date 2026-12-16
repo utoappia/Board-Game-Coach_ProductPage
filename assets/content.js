@@ -582,35 +582,43 @@ window.SITE = {
    "ko": "개인정보 처리방침"
   },
   "updated": {
-   "en": "September 26, 2026",
-   "zh-Hans": "2026 年 9 月 26 日",
-   "zh-Hant": "2026 年 9 月 26 日",
-   "ja": "2026年9月26日",
-   "ko": "2026년 9월 26일"
+   "en": "December 15, 2026",
+   "zh-Hans": "2026 年 12 月 15 日",
+   "zh-Hant": "2026 年 12 月 15 日",
+   "ja": "2026年12月15日",
+   "ko": "2026년 12월 15일"
   },
   "sections": {
    "en": [
     {
      "p": [
-      "This policy applies to all Board Game Coach apps listed on this website, on iOS and Android. In short: our apps do not collect, track or sell any personal information."
+      "This policy covers the Board Game Coach apps listed on this site for iOS and Android. Features vary by game, version and region."
      ]
     },
     {
      "h": "What we collect",
      "p": [
-      "Nothing. Our apps have no accounts, no advertising, no analytics and no tracking of any kind. We do not run servers that receive information from the apps, and we never sell or share personal information."
+      "You can play without a Board Game Coach account. We do not sell your personal information or use advertising or analytics trackers. Online games with friends are optional."
      ]
     },
     {
      "h": "Data on your device",
      "p": [
-      "Your games, history, lesson progress and settings are stored only on your device. The AI coach runs on your device, so your games are never sent anywhere to be analyzed. If you use your device's own backup (such as iCloud or Google backup), this data may be included in that backup, which is handled by Apple or Google. Deleting the app deletes its data."
+      "Your device stores your settings, lesson progress and game history. The AI coach analyzes games on your device. Apple or Google may include app data in device backups if you enable them. Deleting the app does not close an online room or remove a copy of the game saved by another player."
      ]
     },
     {
-     "h": "Game Center (iOS only)",
+     "h": "Online games with friends",
      "p": [
-      "On iPhone and iPad, some games let you play friends through Apple Game Center. This only happens if you sign in to Game Center and start or join a game. Apple then provides your Game Center name to the other player, and the moves of that game pass through Apple's Game Center service so both players can see them. We do not receive or store this information. Apple's use of it is covered by Apple's privacy policy: https://www.apple.com/legal/privacy/"
+      "When you create, join or return to a room, our service hosted by Cloudflare connects the players. It shares the game position, moves, result and connection status with the other player. Rooms have no profiles or chat. An invite code works for up to 10 minutes and stops working when the room fills or closes.",
+      "The service stores the room ID, active invite code, rules, game state, moves, result and timestamps so players can play and resume a game. The app saves a random key on your device to reconnect. The room stores a hash of that key to verify your seat. To limit excessive requests, the service uses your IP address for actions such as creating or joining a room. The IP address is not part of the room record.",
+      "The service deletes the active room record when the room closes or after 14 days without a change to the room. Cloudflare’s database recovery system can retain earlier versions for up to 30 days. Each player may keep a copy of a completed game in their own history."
+     ]
+    },
+    {
+     "h": "Game Center in earlier iOS versions",
+     "p": [
+      "Some older versions use Apple Game Center for games with friends. If you sign in and play this way, Apple shows your Game Center name to the other player and relays the moves. Apple’s privacy policy applies at https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -628,7 +636,7 @@ window.SITE = {
     {
      "h": "Children",
      "p": [
-      "Our apps are suitable for players of all ages and collect no information from anyone, including children."
+      "Children can learn and play against the computer offline. Online rooms use the same information described above for all players. Ask a trusted adult before sharing an invite code, following a link or making a purchase. Only share codes with people you know."
      ]
     },
     {
@@ -647,25 +655,33 @@ window.SITE = {
    "zh-Hans": [
     {
      "p": [
-      "本政策适用于本网站列出的所有 Board Game Coach 应用（iOS 与 Android）。简而言之：我们的应用不收集、不追踪、也不出售任何个人信息。"
+      "本政策适用于本网站列出的 Board Game Coach 系列 iOS 和 Android 应用。不同游戏、版本和地区提供的功能可能有所不同。"
      ]
     },
     {
      "h": "我们收集的信息",
      "p": [
-      "没有。我们的应用没有账号、没有广告、没有数据分析，也没有任何形式的追踪。我们没有接收应用信息的服务器，也绝不出售或分享个人信息。"
+      "无需注册 Board Game Coach 账号即可玩游戏。我们不出售你的个人信息，也不使用广告或分析跟踪工具。你可以自行选择是否和朋友在线对弈。"
      ]
     },
     {
      "h": "设备上的数据",
      "p": [
-      "你的对局、历史记录、课程进度和设置只保存在你的设备上。AI 教练在你的设备上运行，因此你的对局不会被发送到任何地方进行分析。如果你使用设备自带的备份（例如 iCloud 或 Google 备份），这些数据可能会包含在备份中，由 Apple 或 Google 负责处理。删除应用即会删除其数据。"
+      "你的设备会保存设置、课程进度和对局记录。AI 教练在设备上分析对局。如果你开启了设备备份，Apple 或 Google 可能会备份应用数据。删除应用不会关闭在线房间，也不会删除其他玩家保存的对局副本。"
      ]
     },
     {
-     "h": "Game Center（仅限 iOS）",
+     "h": "和朋友在线对弈",
      "p": [
-      "在 iPhone 和 iPad 上，部分游戏可以通过 Apple Game Center 与好友对战。只有在你登录 Game Center 并开始或加入对局时才会使用。届时 Apple 会向对方显示你的 Game Center 名称，对局中的着法会经由 Apple 的 Game Center 服务传递，让双方都能看到。我们不会接收或保存这些信息。Apple 对这些信息的使用受 Apple 隐私政策约束：https://www.apple.com/legal/privacy/"
+      "当你创建、加入或重新进入房间时，我们通过托管在 Cloudflare 上的服务连接双方。对方可以看到局面、着法、对局结果和连接状态。房间内没有个人资料或聊天功能。邀请码最长有效期为 10 分钟，房间满员或关闭后立即失效。",
+      "为方便双方对弈和续局，服务会保存房间编号、有效的邀请码、规则、对局状态、着法、结果及时间记录。应用会在设备上保存一个随机密钥，用于重新连接。房间只保存密钥的哈希值，用来验证你的席位。为防止请求过于频繁，服务会在创建或加入房间等操作中使用你的 IP 地址。房间记录不包含 IP 地址。",
+      "房间关闭或连续 14 天没有变化后，服务会删除在线房间记录。Cloudflare 的数据库恢复系统可能会将历史版本保留最多 30 天。双方都可以在自己的历史记录中保留已结束的对局。"
+     ]
+    },
+    {
+     "h": "旧版 iOS 应用中的 Game Center",
+     "p": [
+      "部分旧版本通过 Apple Game Center 让朋友在线对弈。如果你登录并选择这种方式对弈，Apple 会向对方显示你的 Game Center 名称，并传送双方的着法。相关信息由 Apple 按其隐私政策处理，详见 https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -683,7 +699,7 @@ window.SITE = {
     {
      "h": "儿童",
      "p": [
-      "我们的应用适合所有年龄的玩家，不会收集任何人（包括儿童）的信息。"
+      "孩子可以离线上课、和电脑下棋。在线房间对所有玩家使用的信息与上文所述相同。分享邀请码、打开链接或购买前，请先征得自己信任的大人的同意。只和认识的人分享邀请码。"
      ]
     },
     {
@@ -702,25 +718,33 @@ window.SITE = {
    "zh-Hant": [
     {
      "p": [
-      "本政策適用於本網站列出的所有 Board Game Coach App（iOS 與 Android）。簡而言之：我們的 App 不蒐集、不追蹤，也不出售任何個人資料。"
+      "本政策適用於本網站列出的 Board Game Coach 系列 iOS 與 Android App。各款遊戲、版本及地區提供的功能可能有所不同。"
      ]
     },
     {
      "h": "我們蒐集的資料",
      "p": [
-      "沒有。我們的 App 沒有帳號、沒有廣告、沒有數據分析，也沒有任何形式的追蹤。我們沒有接收 App 資料的伺服器，也絕不出售或分享個人資料。"
+      "不必註冊 Board Game Coach 帳號就能玩遊戲。我們不會出售你的個人資料，也不使用廣告或分析追蹤工具。你可以自行選擇是否和朋友線上對弈。"
      ]
     },
     {
      "h": "裝置上的資料",
      "p": [
-      "你的對局、歷史紀錄、課程進度和設定只儲存在你的裝置上。AI 教練在你的裝置上執行，因此你的對局不會被傳送到任何地方進行分析。如果你使用裝置內建的備份（例如 iCloud 或 Google 備份），這些資料可能會包含在備份中，由 Apple 或 Google 負責處理。刪除 App 即會刪除其資料。"
+      "你的裝置會儲存設定、課程進度和對局紀錄。AI 教練會在裝置上分析對局。如果你開啟了裝置備份，Apple 或 Google 可能會備份 App 資料。刪除 App 不會關閉線上房間，也不會刪除其他玩家儲存的對局副本。"
      ]
     },
     {
-     "h": "Game Center（僅限 iOS）",
+     "h": "和朋友線上對弈",
      "p": [
-      "在 iPhone 和 iPad 上，部分遊戲可以透過 Apple Game Center 與好友對戰。只有在你登入 Game Center 並開始或加入對局時才會使用。屆時 Apple 會向對方顯示你的 Game Center 名稱，對局中的著手會經由 Apple 的 Game Center 服務傳遞，讓雙方都能看到。我們不會接收或保存這些資料。Apple 對這些資料的使用受 Apple 隱私權政策規範：https://www.apple.com/legal/privacy/"
+      "當你建立、加入或重新進入房間時，我們會透過由 Cloudflare 代管的服務連接雙方。對方可以看到局面、著法、對局結果及連線狀態。房間內沒有個人檔案或聊天功能。邀請碼最長有效期限為 10 分鐘，房間額滿或關閉後立即失效。",
+      "為了讓雙方對弈和續局，服務會儲存房間編號、有效的邀請碼、規則、對局狀態、著法、結果及時間紀錄。App 會在裝置上儲存一組隨機金鑰，供重新連線時使用。房間只會儲存金鑰的雜湊值，用來驗證你的席位。為了避免請求過於頻繁，服務會在建立或加入房間等操作中使用你的 IP 位址。房間紀錄不包含 IP 位址。",
+      "房間關閉或連續 14 天沒有變動後，服務會刪除線上房間紀錄。Cloudflare 的資料庫復原系統可能會將舊版本保留最多 30 天。雙方都可以在自己的歷史紀錄中保留已結束的對局。"
+     ]
+    },
+    {
+     "h": "舊版 iOS App 中的 Game Center",
+     "p": [
+      "部分舊版本透過 Apple Game Center 讓朋友線上對弈。如果你登入並選擇以這種方式對弈，Apple 會向對方顯示你的 Game Center 名稱，並傳送雙方的著法。相關資料由 Apple 依其隱私權政策處理，詳見 https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -738,7 +762,7 @@ window.SITE = {
     {
      "h": "兒童",
      "p": [
-      "我們的 App 適合所有年齡的玩家，不會蒐集任何人（包括兒童）的資料。"
+      "孩子可以離線上課、和電腦下棋。線上房間對所有玩家使用的資料與上文所述相同。分享邀請碼、開啟連結或購買前，請先徵得自己信任的大人的同意。只和認識的人分享邀請碼。"
      ]
     },
     {
@@ -757,25 +781,33 @@ window.SITE = {
    "ja": [
     {
      "p": [
-      "本ポリシーは、このウェブサイトに掲載されているすべての Board Game Coach アプリ（iOS・Android）に適用されます。要点：私たちのアプリは個人情報を収集・追跡・販売しません。"
+      "このポリシーは、このサイトに掲載されている iOS・Android 版の Board Game Coach シリーズのアプリに適用されます。利用できる機能はゲーム、バージョン、地域によって異なります。"
      ]
     },
     {
      "h": "収集する情報",
      "p": [
-      "ありません。アカウント、広告、アクセス解析、あらゆる種類のトラッキングはありません。アプリから情報を受け取るサーバーも運用しておらず、個人情報を販売・共有することは一切ありません。"
+      "Board Game Coach のアカウントを作らずに遊べます。個人情報の販売は行いません。広告や利用状況の分析のためにユーザーを追跡するツールも使用しません。友だちとオンラインで対局するかどうかは自分で選べます。"
      ]
     },
     {
      "h": "端末内のデータ",
      "p": [
-      "対局、履歴、レッスンの進み具合、設定はお使いの端末にのみ保存されます。AI コーチは端末上で動作するため、対局が解析のためにどこかへ送られることはありません。端末のバックアップ（iCloud や Google のバックアップなど）をご利用の場合、これらのデータがバックアップに含まれることがあり、Apple または Google が取り扱います。アプリを削除するとデータも削除されます。"
+      "設定、レッスンの進み具合、対局履歴は端末に保存されます。AI コーチは端末上で対局を分析します。端末のバックアップを有効にすると、Apple や Google がアプリのデータをバックアップに含める場合があります。アプリを削除しても、オンラインの部屋は閉じず、対局相手が保存した記録も消えません。"
      ]
     },
     {
-     "h": "Game Center（iOS のみ）",
+     "h": "友だちとのオンライン対局",
      "p": [
-      "iPhone と iPad では、一部のゲームで Apple Game Center を使ってフレンドと対局できます。これは、Game Center にサインインして対局を開始または参加した場合にのみ行われます。その際、Apple があなたの Game Center の名前を相手に表示し、対局の指し手は Apple の Game Center サービスを通じてやり取りされます。私たちがこれらの情報を受け取ったり保存したりすることはありません。Apple による取り扱いは Apple のプライバシーポリシーに従います：https://www.apple.com/legal/privacy/"
+      "部屋を作るとき、参加するとき、部屋に戻るときは、Cloudflare 上で運営するサービスがプレイヤー同士をつなぎます。対局相手には盤面、指し手、対局結果、接続状況が表示されます。部屋にはプロフィールやチャットの機能はありません。招待コードの有効期限は最長 10 分です。部屋が満員になるか閉じると、その時点で無効になります。",
+      "対局やその再開に必要な情報として、部屋の ID、有効な招待コード、ルール、対局の進行状況、指し手、結果、各操作の日時をサービスに保存します。アプリは再接続用のランダムな鍵を端末に保存します。部屋には鍵のハッシュ値を保存し、同じ席に戻るときの確認に使います。部屋の作成や参加などのリクエストが集中するのを防ぐため、サービスは IP アドレスを使って回数を制限します。部屋の記録に IP アドレスは含まれません。",
+      "部屋が閉じたとき、または部屋に変更がないまま 14 日が経過したときに、サービスは運用中の部屋の記録を削除します。Cloudflare のデータベース復旧システムには過去の記録が最長 30 日間残る場合があります。対局が終わった後も、それぞれのプレイヤーは自分の履歴に対局の記録を残せます。"
+     ]
+    },
+    {
+     "h": "以前の iOS 版の Game Center",
+     "p": [
+      "一部の旧バージョンでは、友だちとの対局に Apple の Game Center を使います。サインインしてこの方法で対局すると、Apple が相手にあなたの Game Center の名前を表示し、指し手を双方に伝えます。詳しくは Apple のプライバシーポリシーをご覧ください。https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -793,7 +825,7 @@ window.SITE = {
     {
      "h": "お子さま",
      "p": [
-      "私たちのアプリはすべての年齢の方にお楽しみいただけ、お子さまを含め誰からも情報を収集しません。"
+      "お子さまはオフラインでもレッスンやコンピューターとの対局を楽しめます。オンラインの部屋で使う情報は、すべてのプレイヤーについて上記のとおりです。招待コードを送るとき、リンクを開くとき、買い物をするときは、先に信頼できる大人に相談しましょう。招待コードを送るのは知っている人だけにしましょう。"
      ]
     },
     {
@@ -812,25 +844,33 @@ window.SITE = {
    "ko": [
     {
      "p": [
-      "본 방침은 이 웹사이트에 소개된 모든 Board Game Coach 앱(iOS 및 Android)에 적용됩니다. 요약하면, 저희 앱은 개인정보를 수집, 추적, 판매하지 않습니다."
+      "이 방침은 이 웹사이트에 소개된 Board Game Coach 시리즈의 iOS 및 Android 앱에 적용됩니다. 이용할 수 있는 기능은 게임, 버전, 지역에 따라 다릅니다."
      ]
     },
     {
      "h": "수집하는 정보",
      "p": [
-      "없습니다. 저희 앱에는 계정, 광고, 분석 도구, 어떤 형태의 추적도 없습니다. 앱에서 정보를 받는 서버를 운영하지 않으며, 개인정보를 판매하거나 공유하지 않습니다."
+      "Board Game Coach 계정 없이 게임을 즐길 수 있습니다. 저희는 개인정보를 판매하지 않으며 광고나 이용 분석을 위한 추적 도구를 사용하지 않습니다. 친구와 온라인으로 대국할지는 직접 선택할 수 있습니다."
      ]
     },
     {
      "h": "기기에 저장되는 데이터",
      "p": [
-      "대국, 기록, 레슨 진행 상황, 설정은 사용자의 기기에만 저장됩니다. AI 코치는 기기에서 실행되므로 대국이 분석을 위해 어디로도 전송되지 않습니다. 기기 자체 백업(iCloud 또는 Google 백업 등)을 사용하는 경우 이 데이터가 백업에 포함될 수 있으며, 이는 Apple 또는 Google이 처리합니다. 앱을 삭제하면 데이터도 삭제됩니다."
+      "설정, 수업 진도, 대국 기록은 기기에 저장됩니다. AI 코치는 기기에서 대국을 분석합니다. 기기 백업을 켜 두면 Apple이나 Google이 앱 데이터를 백업에 포함할 수 있습니다. 앱을 삭제해도 온라인 방이 닫히거나 상대방이 저장한 대국 기록이 삭제되지는 않습니다."
      ]
     },
     {
-     "h": "Game Center(iOS 전용)",
+     "h": "친구와 온라인 대국",
      "p": [
-      "iPhone과 iPad에서는 일부 게임에서 Apple Game Center로 친구와 대국할 수 있습니다. 이는 Game Center에 로그인하고 대국을 시작하거나 참가할 때만 이루어집니다. 이때 Apple은 상대에게 사용자의 Game Center 이름을 보여 주고, 대국의 수는 두 사람이 볼 수 있도록 Apple의 Game Center 서비스를 통해 전달됩니다. 저희는 이 정보를 받거나 저장하지 않습니다. Apple의 정보 사용은 Apple 개인정보 처리방침을 따릅니다: https://www.apple.com/legal/privacy/"
+      "방을 만들거나 방에 참여하거나 다시 들어올 때 Cloudflare에서 운영하는 저희 서비스가 두 플레이어를 연결합니다. 상대방은 판의 상태, 양쪽이 둔 수, 대국 결과와 연결 상태를 볼 수 있습니다. 방에는 프로필이나 채팅 기능이 없습니다. 초대 코드는 최대 10분 동안 유효하며 방이 가득 차거나 닫히면 즉시 만료됩니다.",
+      "대국을 진행하고 이어 둘 수 있도록 서비스는 방 ID, 유효한 초대 코드, 규칙, 대국 상태, 양쪽이 둔 수, 결과와 각 동작의 시각을 저장합니다. 앱은 다시 연결할 때 쓸 무작위 키를 기기에 저장합니다. 방에는 이 키의 해시값을 저장해 원래 자리에 돌아온 플레이어를 확인합니다. 방 만들기나 참여 요청 등이 너무 자주 들어오는 것을 막기 위해 서비스는 IP 주소를 사용해 요청 횟수를 제한합니다. 방 기록에는 IP 주소가 포함되지 않습니다.",
+      "방이 닫히거나 14일 동안 방에 변화가 없으면 서비스는 사용 중인 방 기록을 삭제합니다. Cloudflare의 데이터베이스 복구 시스템에는 이전 버전이 최대 30일 동안 남을 수 있습니다. 두 플레이어 모두 끝난 대국을 각자의 기록에 보관할 수 있습니다."
+     ]
+    },
+    {
+     "h": "이전 iOS 버전의 Game Center",
+     "p": [
+      "일부 이전 버전에서는 친구와 대국할 때 Apple Game Center를 사용합니다. 로그인한 뒤 이 방법으로 대국하면 Apple이 상대방에게 내 Game Center 이름을 보여 주고 양쪽이 둔 수를 전달합니다. 자세한 내용은 Apple 개인정보 처리방침을 참고하세요. https://www.apple.com/legal/privacy/"
      ]
     },
     {
@@ -848,7 +888,7 @@ window.SITE = {
     {
      "h": "어린이",
      "p": [
-      "저희 앱은 모든 연령의 플레이어에게 적합하며, 어린이를 포함해 누구의 정보도 수집하지 않습니다."
+      "어린이는 오프라인으로 수업을 듣고 컴퓨터와 대국할 수 있습니다. 온라인 방에서는 모든 플레이어에게 위에서 설명한 정보 처리 방식이 적용됩니다. 초대 코드를 보내거나 링크를 열거나 구매하기 전에는 믿을 수 있는 어른에게 먼저 물어보세요. 초대 코드는 아는 사람에게만 보내세요."
      ]
     },
     {
