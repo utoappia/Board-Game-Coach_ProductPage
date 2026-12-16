@@ -582,35 +582,37 @@ window.SITE = {
    "ko": "개인정보 처리방침"
   },
   "updated": {
-   "en": "September 26, 2026",
-   "zh-Hans": "2026 年 9 月 26 日",
-   "zh-Hant": "2026 年 9 月 26 日",
-   "ja": "2026年9月26日",
-   "ko": "2026년 9월 26일"
+   "en": "December 15, 2026",
+   "zh-Hans": "2026 年 12 月 15 日",
+   "zh-Hant": "2026 年 12 月 15 日",
+   "ja": "2026年12月15日",
+   "ko": "2026년 12월 15일"
   },
   "sections": {
    "en": [
     {
      "p": [
-      "This policy applies to all Board Game Coach apps listed on this website, on iOS and Android. In short: our apps do not collect, track or sell any personal information."
+      "This policy explains how Utoappia handles data in the Board Game Coach apps listed here, including Mancala Coach on Android and Board Game Coach on iOS."
      ]
     },
     {
      "h": "What we collect",
      "p": [
-      "Nothing. Our apps have no accounts, no advertising, no analytics and no tracking of any kind. We do not run servers that receive information from the apps, and we never sell or share personal information."
+      "You can play without an account. Our apps have no ads, analytics or tracking. We do not sell personal information. The coach analyzes moves on your device."
      ]
     },
     {
      "h": "Data on your device",
      "p": [
-      "Your games, history, lesson progress and settings are stored only on your device. The AI coach runs on your device, so your games are never sent anywhere to be analyzed. If you use your device's own backup (such as iCloud or Google backup), this data may be included in that backup, which is handled by Apple or Google. Deleting the app deletes its data."
+      "The app saves your settings, progress and game history on your device. Deleting the app removes its local data. Your device backups may contain copies, managed by your backup provider. Online rooms have a separate lifetime."
      ]
     },
     {
-     "h": "Game Center (iOS only)",
+     "h": "Playing with a friend and other online services",
      "p": [
-      "On iPhone and iPad, some games let you play friends through Apple Game Center. This only happens if you sign in to Game Center and start or join a game. Apple then provides your Game Center name to the other player, and the moves of that game pass through Apple's Game Center service so both players can see them. We do not receive or store this information. Apple's use of it is covered by Apple's privacy policy: https://www.apple.com/legal/privacy/"
+      "In versions with room codes, online play is optional. Our service on Cloudflare uses encrypted connections to exchange the game setup, moves and results with the players in your room. It stores the room state, timestamps and hashed player keys so you can reconnect. It does not ask for a name, contacts or a chat message. A code works for up to 10 minutes or until a friend joins. We delete the room when it closes or after 14 days without a change.",
+      "Cloudflare processes your IP address to handle connections and limit repeated requests. The room record does not contain your IP address. The iOS collection can also download game models from Apple or our Cloudflare download service. Older versions that use Game Center send online moves through Apple and can show your Game Center name to the other player.",
+      "Read-aloud features pass lesson text to the speech service selected on your device. Some voices may need a network connection. The app does not record your voice."
      ]
     },
     {
@@ -628,7 +630,7 @@ window.SITE = {
     {
      "h": "Children",
      "p": [
-      "Our apps are suitable for players of all ages and collect no information from anyone, including children."
+      "These practices apply to children too. Keep room codes private. Ask a grown-up for help before sharing a code with a friend you know, contacting us or following a link to another service."
      ]
     },
     {
@@ -640,32 +642,35 @@ window.SITE = {
     {
      "h": "Contact",
      "p": [
-      "Questions about privacy? Email us at utoappia@gmail.com."
+      "Questions about privacy? Email us at utoappia@gmail.com.",
+      "If you choose to email us, we receive your email address and the contents of your message so we can reply. You can contact us to request deletion of your message."
      ]
     }
    ],
    "zh-Hans": [
     {
      "p": [
-      "本政策适用于本网站列出的所有 Board Game Coach 应用（iOS 与 Android）。简而言之：我们的应用不收集、不追踪、也不出售任何个人信息。"
+      "本政策说明 Utoappia 如何处理本站列出的棋盘教练应用中的数据，包括 Android 版 Mancala Coach 和 iOS 版棋盘教练。"
      ]
     },
     {
      "h": "我们收集的信息",
      "p": [
-      "没有。我们的应用没有账号、没有广告、没有数据分析，也没有任何形式的追踪。我们没有接收应用信息的服务器，也绝不出售或分享个人信息。"
+      "无需注册账号即可玩游戏。应用没有广告、数据分析或跟踪功能。我们不出售个人信息。教练在你的设备上分析走法。"
      ]
     },
     {
      "h": "设备上的数据",
      "p": [
-      "你的对局、历史记录、课程进度和设置只保存在你的设备上。AI 教练在你的设备上运行，因此你的对局不会被发送到任何地方进行分析。如果你使用设备自带的备份（例如 iCloud 或 Google 备份），这些数据可能会包含在备份中，由 Apple 或 Google 负责处理。删除应用即会删除其数据。"
+      "设置、学习进度和对局记录保存在你的设备上。删除应用会移除本机数据。设备备份中可能有副本，由备份服务商管理。联机房间的保留时间另有规定。"
      ]
     },
     {
-     "h": "Game Center（仅限 iOS）",
+     "h": "好友对局和其他网络服务",
      "p": [
-      "在 iPhone 和 iPad 上，部分游戏可以通过 Apple Game Center 与好友对战。只有在你登录 Game Center 并开始或加入对局时才会使用。届时 Apple 会向对方显示你的 Game Center 名称，对局中的着法会经由 Apple 的 Game Center 服务传递，让双方都能看到。我们不会接收或保存这些信息。Apple 对这些信息的使用受 Apple 隐私政策约束：https://www.apple.com/legal/privacy/"
+      "支持房间码的版本可选择联机对局。我们在 Cloudflare 上运行的服务通过加密连接，在房间内的玩家之间传递对局设置、走法和结果。为方便重新连接，服务会保存房间状态、时间记录和玩家密钥的哈希值。无需提供姓名或通讯录，也没有聊天功能。房间码最多有效 10 分钟，好友加入后立即失效。房间关闭或连续 14 天没有变化时，我们会删除房间数据。",
+      "Cloudflare 使用你的 IP 地址处理连接和限制重复请求。房间记录中不保存 IP 地址。iOS 合集还可从 Apple 或我们的 Cloudflare 下载服务获取游戏模型。使用 Game Center 的旧版应用通过 Apple 传递走法，对手可能看到你的 Game Center 名称。",
+      "朗读功能会把课程文字交给你在设备上选择的语音服务。有些声音可能需要联网。应用不会录制你的声音。"
      ]
     },
     {
@@ -683,7 +688,7 @@ window.SITE = {
     {
      "h": "儿童",
      "p": [
-      "我们的应用适合所有年龄的玩家，不会收集任何人（包括儿童）的信息。"
+      "儿童也适用本政策。请保管好房间码。私下把房间码发给认识的朋友、联系我们或打开外部链接前，请先找大人帮忙。"
      ]
     },
     {
@@ -695,32 +700,35 @@ window.SITE = {
     {
      "h": "联系我们",
      "p": [
-      "有关隐私的问题？请发送电子邮件至 utoappia@gmail.com。"
+      "有关隐私的问题？请发送电子邮件至 utoappia@gmail.com。",
+      "如果你发邮件给我们，我们会收到你的邮箱地址和邮件内容，以便回复。你可以联系我们，要求删除邮件。"
      ]
     }
    ],
    "zh-Hant": [
     {
      "p": [
-      "本政策適用於本網站列出的所有 Board Game Coach App（iOS 與 Android）。簡而言之：我們的 App 不蒐集、不追蹤，也不出售任何個人資料。"
+      "本政策說明 Utoappia 如何處理本站列出的棋盤教練 App 中的資料，包括 Android 版 Mancala Coach 和 iOS 版棋盤教練。"
      ]
     },
     {
      "h": "我們蒐集的資料",
      "p": [
-      "沒有。我們的 App 沒有帳號、沒有廣告、沒有數據分析，也沒有任何形式的追蹤。我們沒有接收 App 資料的伺服器，也絕不出售或分享個人資料。"
+      "不必註冊帳號就能玩遊戲。App 沒有廣告、數據分析或追蹤功能。我們不出售個人資料。教練在你的裝置上分析走法。"
      ]
     },
     {
      "h": "裝置上的資料",
      "p": [
-      "你的對局、歷史紀錄、課程進度和設定只儲存在你的裝置上。AI 教練在你的裝置上執行，因此你的對局不會被傳送到任何地方進行分析。如果你使用裝置內建的備份（例如 iCloud 或 Google 備份），這些資料可能會包含在備份中，由 Apple 或 Google 負責處理。刪除 App 即會刪除其資料。"
+      "設定、學習進度和對局紀錄會儲存在你的裝置上。刪除 App 會移除裝置上的資料。裝置備份中可能有副本，由備份服務商管理。線上房間的保留時間另有規定。"
      ]
     },
     {
-     "h": "Game Center（僅限 iOS）",
+     "h": "好友對局和其他網路服務",
      "p": [
-      "在 iPhone 和 iPad 上，部分遊戲可以透過 Apple Game Center 與好友對戰。只有在你登入 Game Center 並開始或加入對局時才會使用。屆時 Apple 會向對方顯示你的 Game Center 名稱，對局中的著手會經由 Apple 的 Game Center 服務傳遞，讓雙方都能看到。我們不會接收或保存這些資料。Apple 對這些資料的使用受 Apple 隱私權政策規範：https://www.apple.com/legal/privacy/"
+      "支援房間代碼的版本可選擇連線對局。我們在 Cloudflare 上執行的服務透過加密連線，在房間內的玩家之間傳遞對局設定、走法和結果。為了方便重新連線，服務會儲存房間狀態、時間紀錄和玩家金鑰的雜湊值。無須提供姓名或聯絡人資料，也沒有聊天功能。房間代碼最多有效 10 分鐘，好友加入後立即失效。房間關閉或連續 14 天沒有變化時，我們會刪除房間資料。",
+      "Cloudflare 使用你的 IP 位址處理連線和限制重複請求。房間紀錄中不儲存 IP 位址。iOS 合集也可從 Apple 或我們的 Cloudflare 下載服務取得遊戲模型。使用 Game Center 的舊版 App 透過 Apple 傳遞走法，對手可能看到你的 Game Center 名稱。",
+      "朗讀功能會把課程文字交給你在裝置上選擇的語音服務。有些聲音可能需要連上網路。App 不會錄下你的聲音。"
      ]
     },
     {
@@ -738,7 +746,7 @@ window.SITE = {
     {
      "h": "兒童",
      "p": [
-      "我們的 App 適合所有年齡的玩家，不會蒐集任何人（包括兒童）的資料。"
+      "兒童也適用本政策。請保管好房間代碼。私下將房間代碼傳給認識的朋友、聯絡我們或開啟外部連結前，請先找大人幫忙。"
      ]
     },
     {
@@ -750,32 +758,35 @@ window.SITE = {
     {
      "h": "聯絡我們",
      "p": [
-      "有關隱私的問題？請寄電子郵件至 utoappia@gmail.com。"
+      "有關隱私的問題？請寄電子郵件至 utoappia@gmail.com。",
+      "你寄信給我們時，我們會收到你的電子郵件地址和信件內容，以便回覆。你可以聯絡我們，要求刪除信件。"
      ]
     }
    ],
    "ja": [
     {
      "p": [
-      "本ポリシーは、このウェブサイトに掲載されているすべての Board Game Coach アプリ（iOS・Android）に適用されます。要点：私たちのアプリは個人情報を収集・追跡・販売しません。"
+      "このポリシーは、Android 版 Mancala Coach や iOS 版 Board Game Coach をはじめ、当サイトに掲載しているアプリで Utoappia がデータをどのように扱うかを説明します。"
      ]
     },
     {
      "h": "収集する情報",
      "p": [
-      "ありません。アカウント、広告、アクセス解析、あらゆる種類のトラッキングはありません。アプリから情報を受け取るサーバーも運用しておらず、個人情報を販売・共有することは一切ありません。"
+      "アカウントなしで遊べます。広告、利用状況の分析、トラッキングはありません。個人情報の販売も行いません。コーチは端末上で指し手を分析します。"
      ]
     },
     {
      "h": "端末内のデータ",
      "p": [
-      "対局、履歴、レッスンの進み具合、設定はお使いの端末にのみ保存されます。AI コーチは端末上で動作するため、対局が解析のためにどこかへ送られることはありません。端末のバックアップ（iCloud や Google のバックアップなど）をご利用の場合、これらのデータがバックアップに含まれることがあり、Apple または Google が取り扱います。アプリを削除するとデータも削除されます。"
+      "設定、学習の進み具合、対局の履歴は端末に保存されます。アプリを削除すると端末上のデータも消えます。バックアップに残る場合は、バックアップの提供元が管理します。オンラインの部屋の保存期間は別に定めています。"
      ]
     },
     {
-     "h": "Game Center（iOS のみ）",
+     "h": "友だちとの対局とネットワークの利用",
      "p": [
-      "iPhone と iPad では、一部のゲームで Apple Game Center を使ってフレンドと対局できます。これは、Game Center にサインインして対局を開始または参加した場合にのみ行われます。その際、Apple があなたの Game Center の名前を相手に表示し、対局の指し手は Apple の Game Center サービスを通じてやり取りされます。私たちがこれらの情報を受け取ったり保存したりすることはありません。Apple による取り扱いは Apple のプライバシーポリシーに従います：https://www.apple.com/legal/privacy/"
+      "部屋のコードに対応するバージョンでは、希望すればオンラインで対局できます。Cloudflare 上の当社のサービスが、暗号化した接続で対局設定、指し手、結果を同じ部屋のプレイヤーに伝えます。再接続のために、部屋の状態、日時、各プレイヤーの鍵のハッシュ値を保存します。名前や連絡先は求めません。チャットもありません。コードは最長 10 分間有効で、友だちが参加すると無効になります。部屋を閉じたとき、または 14 日間変更がないときに部屋のデータを削除します。",
+      "Cloudflare は接続の処理と繰り返しのリクエストの制限に IP アドレスを使用します。部屋の記録に IP アドレスは保存しません。iOS のゲーム集では Apple または当社の Cloudflare 配信サービスからゲームのモデルをダウンロードする場合があります。Game Center 対応の旧版では指し手が Apple を経由し、対局相手に Game Center の名前が表示されることがあります。",
+      "読み上げ機能はレッスンの文章を端末で選んだ音声サービスに渡します。音声によってはインターネット接続が必要です。アプリが声を録音することはありません。"
      ]
     },
     {
@@ -793,7 +804,7 @@ window.SITE = {
     {
      "h": "お子さま",
      "p": [
-      "私たちのアプリはすべての年齢の方にお楽しみいただけ、お子さまを含め誰からも情報を収集しません。"
+      "お子さまにも同じ方針が適用されます。部屋のコードは公開しないでください。知っている友だちだけにコードを伝えるとき、問い合わせるとき、外部のリンクを開くときは、大人と一緒に行ってください。"
      ]
     },
     {
@@ -805,32 +816,35 @@ window.SITE = {
     {
      "h": "お問い合わせ",
      "p": [
-      "プライバシーに関するご質問は utoappia@gmail.com までメールでお寄せください。"
+      "プライバシーに関するご質問は utoappia@gmail.com までメールでお寄せください。",
+      "メールでお問い合わせいただくと、返信のためにメールアドレスと本文を受け取ります。メールの削除をご希望の場合はご連絡ください。"
      ]
     }
    ],
    "ko": [
     {
      "p": [
-      "본 방침은 이 웹사이트에 소개된 모든 Board Game Coach 앱(iOS 및 Android)에 적용됩니다. 요약하면, 저희 앱은 개인정보를 수집, 추적, 판매하지 않습니다."
+      "이 정책은 Android용 Mancala Coach와 iOS용 Board Game Coach를 비롯하여 이 사이트에 소개된 앱에서 Utoappia가 데이터를 처리하는 방법을 설명합니다."
      ]
     },
     {
      "h": "수집하는 정보",
      "p": [
-      "없습니다. 저희 앱에는 계정, 광고, 분석 도구, 어떤 형태의 추적도 없습니다. 앱에서 정보를 받는 서버를 운영하지 않으며, 개인정보를 판매하거나 공유하지 않습니다."
+      "계정 없이 게임을 즐길 수 있습니다. 앱에 광고, 이용 분석, 추적 기능이 없으며 개인 정보를 판매하지 않습니다. 코치는 기기에서 수를 분석합니다."
      ]
     },
     {
      "h": "기기에 저장되는 데이터",
      "p": [
-      "대국, 기록, 레슨 진행 상황, 설정은 사용자의 기기에만 저장됩니다. AI 코치는 기기에서 실행되므로 대국이 분석을 위해 어디로도 전송되지 않습니다. 기기 자체 백업(iCloud 또는 Google 백업 등)을 사용하는 경우 이 데이터가 백업에 포함될 수 있으며, 이는 Apple 또는 Google이 처리합니다. 앱을 삭제하면 데이터도 삭제됩니다."
+      "설정, 학습 진도, 대국 기록은 기기에 저장됩니다. 앱을 삭제하면 기기의 앱 데이터도 지워집니다. 기기 백업에 사본이 남을 수 있으며 백업 서비스 제공업체가 이를 관리합니다. 온라인 방의 보관 기간은 별도로 정해져 있습니다."
      ]
     },
     {
-     "h": "Game Center(iOS 전용)",
+     "h": "친구와의 대국 및 네트워크 서비스",
      "p": [
-      "iPhone과 iPad에서는 일부 게임에서 Apple Game Center로 친구와 대국할 수 있습니다. 이는 Game Center에 로그인하고 대국을 시작하거나 참가할 때만 이루어집니다. 이때 Apple은 상대에게 사용자의 Game Center 이름을 보여 주고, 대국의 수는 두 사람이 볼 수 있도록 Apple의 Game Center 서비스를 통해 전달됩니다. 저희는 이 정보를 받거나 저장하지 않습니다. Apple의 정보 사용은 Apple 개인정보 처리방침을 따릅니다: https://www.apple.com/legal/privacy/"
+      "방 코드를 지원하는 버전에서는 원하는 경우 온라인으로 대국할 수 있습니다. Cloudflare에서 운영하는 저희 서비스는 암호화된 연결을 통해 같은 방의 플레이어에게 대국 설정, 수, 결과를 전달합니다. 다시 연결할 수 있도록 방 상태, 시각 정보, 플레이어별 키의 해시값을 저장합니다. 이름이나 연락처를 요청하지 않으며 채팅 기능도 없습니다. 코드는 최대 10분간 유효하며 친구가 입장하면 바로 만료됩니다. 방을 닫거나 14일 동안 변경 사항이 없으면 방 데이터를 삭제합니다.",
+      "Cloudflare는 연결을 처리하고 반복 요청을 제한하기 위해 IP 주소를 사용합니다. 방 기록에는 IP 주소를 저장하지 않습니다. iOS 게임 모음 앱은 Apple 또는 저희 Cloudflare 다운로드 서비스에서 게임 모델을 받을 수 있습니다. Game Center를 사용하는 이전 버전에서는 Apple을 통해 수를 전송하며 상대에게 Game Center 이름이 보일 수 있습니다.",
+      "읽어 주기 기능은 수업 내용을 기기에서 선택한 음성 서비스로 전달합니다. 일부 음성에는 인터넷 연결이 필요할 수 있습니다. 앱은 사용자의 목소리를 녹음하지 않습니다."
      ]
     },
     {
@@ -848,7 +862,7 @@ window.SITE = {
     {
      "h": "어린이",
      "p": [
-      "저희 앱은 모든 연령의 플레이어에게 적합하며, 어린이를 포함해 누구의 정보도 수집하지 않습니다."
+      "어린이에게도 같은 정책이 적용됩니다. 방 코드를 공개하지 마세요. 아는 친구에게만 코드를 보내고, 코드를 보내거나 문의하거나 외부 링크를 열 때는 어른과 함께하세요."
      ]
     },
     {
@@ -860,7 +874,8 @@ window.SITE = {
     {
      "h": "문의",
      "p": [
-      "개인정보 관련 문의는 utoappia@gmail.com로 이메일을 보내 주세요."
+      "개인정보 관련 문의는 utoappia@gmail.com로 이메일을 보내 주세요.",
+      "이메일로 문의하시면 답변을 위해 이메일 주소와 메시지 내용을 받습니다. 이메일 삭제를 원하시면 저희에게 요청해 주세요."
      ]
     }
    ]
@@ -879,7 +894,7 @@ window.SITE = {
     {
      "h": "Contact us",
      "p": [
-      "Questions, ideas or a problem? Email us at utoappia@gmail.com. Please include the app's name, its version and your device (for example: Go, version 1.4, iPhone 15 with iOS 18). In the app, About › Contact us fills this in for you.",
+      "For help, email utoappia@gmail.com. In About, tap Email to start a message with the app name, version and operating system in the subject. Leave out personal details and room codes. Children should ask a grown-up for help before contacting us.",
       "You can also follow us and send a message on Facebook: https://www.facebook.com/profile.php?id=61594978761382"
      ]
     },
@@ -890,15 +905,15 @@ window.SITE = {
      ]
     },
     {
-     "h": "Playing friends online (iPhone and iPad)",
+     "h": "Playing with a friend",
      "p": [
-      "Games with an Online tab let you play friends through Apple Game Center. Sign in to Game Center (Settings › Game Center on your device), then tap New game with a friend. Your friend receives the game after your first move. Turns can take as long as you like; each player gets a notification when it is their turn."
+      "If your version has room codes, open Online and make a room. Share the six-digit code privately with a friend you know. Your friend opens the same game and enters the code within 10 minutes. Make a new code if it expires. No chat or account is needed."
      ]
     },
     {
      "h": "My progress is gone",
      "p": [
-      "Your games and progress are stored only on your device, so deleting the app deletes them. They are included in your device's own backup (iCloud or Google backup) if that is turned on."
+      "Your saved games and progress are on your device. Deleting the app removes local copies. If you use device backups, check your backup settings for a copy. Online rooms do not back up lesson progress."
      ]
     },
     {
@@ -913,7 +928,7 @@ window.SITE = {
     {
      "h": "联系我们",
      "p": [
-      "有问题、建议或遇到困难？请发送电子邮件至 utoappia@gmail.com。请注明应用名称、版本和你的设备（例如：围棋，版本 1.4，iPhone 15，iOS 18）。在应用中通过“关于 › 联系我们”发送邮件，会自动填好这些信息。",
+      "需要帮助时，请发邮件至 utoappia@gmail.com。在“关于”页面点按电子邮件按钮，邮件主题会自动填入应用名称、版本和操作系统。请勿填写个人信息或房间码。小朋友请先找大人帮忙。",
       "你也可以在 Facebook 上关注我们并留言：https://www.facebook.com/profile.php?id=61594978761382"
      ]
     },
@@ -924,15 +939,15 @@ window.SITE = {
      ]
     },
     {
-     "h": "在线与好友对战（iPhone 与 iPad）",
+     "h": "和朋友对局",
      "p": [
-      "带有“在线”标签页的游戏可以通过 Apple Game Center 与好友对战。先登录 Game Center（设备的“设置 › Game Center”），然后点击“和好友开新局”。你走出第一步后，好友就会收到对局。每一步想多久都可以，轮到谁时谁就会收到通知。"
+      "如果你的版本支持房间码，请在联机页面创建房间。把六位数字房间码私下告诉认识的朋友。朋友需在 10 分钟内打开同一个游戏并输入房间码。过期后可以重新生成。无需账号，也没有聊天功能。"
      ]
     },
     {
      "h": "我的进度不见了",
      "p": [
-      "你的对局和进度只保存在你的设备上，因此删除应用会一并删除它们。如果你开启了设备自带的备份（iCloud 或 Google 备份），这些数据会包含在备份中。"
+      "对局记录和学习进度保存在设备上。删除应用会移除本机数据。若设备已开启备份，请查看备份中是否有副本。联机房间不会备份学习进度。"
      ]
     },
     {
@@ -947,7 +962,7 @@ window.SITE = {
     {
      "h": "聯絡我們",
      "p": [
-      "有問題、建議或遇到困難？請寄電子郵件至 utoappia@gmail.com。請註明 App 名稱、版本和你的裝置（例如：圍棋，版本 1.4，iPhone 15，iOS 18）。在 App 中透過「關於 › 聯絡我們」寄信，會自動填好這些資訊。",
+      "需要協助時，請寄信至 utoappia@gmail.com。在「關於」頁面點一下電子郵件按鈕，郵件主旨會自動填入 App 名稱、版本和作業系統。請勿填寫個人資料或房間代碼。小朋友請先找大人幫忙。",
       "你也可以在 Facebook 上追蹤我們並留言：https://www.facebook.com/profile.php?id=61594978761382"
      ]
     },
@@ -958,15 +973,15 @@ window.SITE = {
      ]
     },
     {
-     "h": "線上與好友對戰（iPhone 與 iPad）",
+     "h": "與朋友對局",
      "p": [
-      "有「線上」分頁的遊戲可以透過 Apple Game Center 與好友對戰。先登入 Game Center（裝置的「設定 › Game Center」），然後點選「和好友開新局」。你下出第一步後，好友就會收到對局。每一步想多久都可以，輪到誰時誰就會收到通知。"
+      "如果你的版本支援房間代碼，請在線上對局頁面建立房間。把六位數的房間代碼私下告訴認識的朋友。朋友需在 10 分鐘內開啟同一款遊戲並輸入代碼。過期後可以產生新代碼。不必註冊帳號，也沒有聊天功能。"
      ]
     },
     {
      "h": "我的進度不見了",
      "p": [
-      "你的對局和進度只儲存在你的裝置上，因此刪除 App 會一併刪除它們。如果你開啟了裝置內建的備份（iCloud 或 Google 備份），這些資料會包含在備份中。"
+      "對局紀錄和學習進度儲存在裝置上。刪除 App 會移除裝置上的資料。若已開啟備份，請查看備份中是否有副本。線上房間不會備份學習進度。"
      ]
     },
     {
@@ -981,7 +996,7 @@ window.SITE = {
     {
      "h": "お問い合わせ",
      "p": [
-      "ご質問、ご意見、不具合のご報告は utoappia@gmail.com までメールでお寄せください。アプリ名、バージョン、お使いの端末（例：囲碁、バージョン 1.4、iPhone 15・iOS 18）をお書き添えください。アプリの「情報 › お問い合わせ」から送ると自動で入力されます。",
+      "お問い合わせは utoappia@gmail.com まで。「情報」画面でメールのボタンを押すと、件名にアプリ名、バージョン、OS が入ります。個人情報や部屋のコードは書かないでください。お子さんは大人と一緒に連絡してください。",
       "Facebook でフォローしてメッセージを送ることもできます：https://www.facebook.com/profile.php?id=61594978761382"
      ]
     },
@@ -992,15 +1007,15 @@ window.SITE = {
      ]
     },
     {
-     "h": "フレンドとオンライン対局（iPhone・iPad）",
+     "h": "友だちと対局する",
      "p": [
-      "「オンライン」タブのあるゲームでは、Apple Game Center でフレンドと対局できます。Game Center にサインインし（端末の「設定 › Game Center」）、「友だちと新しく対局」をタップします。あなたが最初の一手を指すと、フレンドに対局が届きます。持ち時間はなく、自分の番になると通知が届きます。"
+      "部屋のコードに対応するバージョンでは、オンライン画面で部屋を作ります。6 桁のコードを知っている友だちだけに伝えます。友だちは 10 分以内に同じゲームを開いてコードを入力します。期限が切れたら新しいコードを作れます。アカウントは不要で、チャットはありません。"
      ]
     },
     {
      "h": "進み具合が消えた",
      "p": [
-      "対局や進み具合は端末にのみ保存されるため、アプリを削除すると消えてしまいます。端末のバックアップ（iCloud や Google のバックアップ）がオンになっていれば、バックアップに含まれます。"
+      "対局履歴と学習の進み具合は端末に保存されます。アプリの削除で端末上のデータは消えます。バックアップを有効にしている場合は、コピーが残っているかご確認ください。オンラインの部屋には学習の進み具合は保存されません。"
      ]
     },
     {
@@ -1015,7 +1030,7 @@ window.SITE = {
     {
      "h": "문의하기",
      "p": [
-      "질문, 의견, 문제가 있으신가요? utoappia@gmail.com로 이메일을 보내 주세요. 앱 이름, 버전, 사용 중인 기기를 함께 적어 주세요(예: 바둑, 버전 1.4, iPhone 15, iOS 18). 앱의 '정보 › 문의하기'에서 보내면 자동으로 채워집니다.",
+      "도움이 필요하면 utoappia@gmail.com으로 이메일을 보내 주세요. 정보 화면에서 이메일 버튼을 누르면 제목에 앱 이름과 버전, 운영체제가 자동으로 들어갑니다. 개인정보나 방 코드는 적지 마세요. 어린이는 어른과 함께 문의해 주세요.",
       "Facebook에서 팔로우하고 메시지를 보내실 수도 있습니다: https://www.facebook.com/profile.php?id=61594978761382"
      ]
     },
@@ -1026,15 +1041,15 @@ window.SITE = {
      ]
     },
     {
-     "h": "친구와 온라인 대국(iPhone 및 iPad)",
+     "h": "친구와 대국하기",
      "p": [
-      "'온라인' 탭이 있는 게임에서는 Apple Game Center로 친구와 대국할 수 있습니다. Game Center에 로그인한 뒤(기기의 '설정 › Game Center') '친구와 새 대국'을 누르세요. 첫 수를 두면 친구에게 게임이 전달됩니다. 시간 제한은 없으며, 자기 차례가 되면 알림을 받습니다."
+      "방 코드를 지원하는 버전에서는 온라인 화면에서 방을 만드세요. 아는 친구에게만 여섯 자리 코드를 알려 주세요. 친구는 10분 안에 같은 게임을 열고 코드를 입력합니다. 코드가 만료되면 새로 만들 수 있습니다. 계정은 필요 없고 채팅 기능은 없습니다."
      ]
     },
     {
      "h": "진행 상황이 사라졌어요",
      "p": [
-      "대국과 진행 상황은 기기에만 저장되므로 앱을 삭제하면 함께 삭제됩니다. 기기 자체 백업(iCloud 또는 Google 백업)이 켜져 있다면 백업에 포함됩니다."
+      "대국 기록과 학습 진도는 기기에 저장됩니다. 앱을 삭제하면 기기의 데이터도 지워집니다. 기기 백업을 사용 중이라면 백업에 사본이 있는지 확인하세요. 온라인 방은 학습 진도를 백업하지 않습니다."
      ]
     },
     {
