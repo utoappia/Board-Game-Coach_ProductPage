@@ -32,7 +32,47 @@ function render(page, lang) {
   return html;
 }
 
-for (const lang of ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko']) {
+const LANGS = (() => { const c = { window: {} }; vm.runInNewContext(content, c); return Object.keys(c.window.SITE.langNames); })();
+
+test('every text has all ' + LANGS.length + ' languages', () => {
+  const c = { window: {} };
+  vm.runInNewContext(content, c);
+  const missing = [];
+  (function walk(o, p) {
+    if (o && typeof o === 'object' && !Array.isArray(o) && 'en' in o && 'ja' in o) {
+      for (const l of LANGS) if (o[l] == null || o[l] === '') missing.push(p + ' ' + l);
+      return;
+    }
+    if (o && typeof o === 'object') for (const k of Object.keys(o)) walk(o[k], p + '.' + k);
+  })(c.window.SITE, 'SITE');
+  assert.deepEqual(missing, []);
+  assert.equal(LANGS.length, 27);
+});
+
+// Right-to-left languages set dir="rtl"; browser tags fall back to the base language.
+function pick(search, languages) {
+  const document = {
+    body: { getAttribute: (key) => ({ 'data-page': 'support', 'data-root': '../' })[key], appendChild() {} },
+    documentElement: {},
+    createElement: () => ({ get content() { return this.innerHTML; } }),
+    querySelector: () => null,
+  };
+  const context = { document, URLSearchParams, window: {}, location: { search }, navigator: { languages } };
+  vm.runInNewContext(content, context);
+  vm.runInNewContext(app, context);
+  return [document.documentElement.lang, document.documentElement.dir];
+}
+test('language choice and direction', () => {
+  assert.deepEqual(pick('?lang=fa', []), ['fa', 'rtl']);
+  assert.deepEqual(pick('?lang=de', []), ['de', 'ltr']);
+  assert.deepEqual(pick('', ['pt-PT', 'en']), ['pt-BR', 'ltr']);
+  assert.deepEqual(pick('', ['ar-EG']), ['ar', 'rtl']);
+  assert.deepEqual(pick('', ['zh-TW']), ['zh-Hant', 'ltr']);
+  assert.deepEqual(pick('', ['es_MX']), ['es', 'ltr']);
+  assert.deepEqual(pick('', ['sv-SE']), ['en', 'ltr']);
+});
+
+for (const lang of LANGS) {
   test('privacy and support in ' + lang, () => {
     const privacy = render('privacy', lang);
     const support = render('support', lang);

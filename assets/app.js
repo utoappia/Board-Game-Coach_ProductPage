@@ -9,22 +9,22 @@
 (function () {
   'use strict';
 
-  var LANGS = ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko'];
+  var S = window.SITE;
+  var LANGS = Object.keys(S.langNames);
+  var RTL = ['ar', 'fa', 'ur'];
   var body = document.body;
   var root = body.getAttribute('data-root') || '';
   var page = body.getAttribute('data-page');
 
   // ---- Language -----------------------------------------------------------
+  /** A browser or ?lang= tag → one of LANGS: exact code, else Chinese by script/region, else the base language (pt → pt-BR). */
   function normalize(tag) {
     if (!tag) return null;
-    var t = String(tag).toLowerCase();
-    if (t === 'en' || t.indexOf('en-') === 0) return 'en';
-    if (t === 'ja' || t.indexOf('ja-') === 0) return 'ja';
-    if (t === 'ko' || t.indexOf('ko-') === 0) return 'ko';
-    if (t.indexOf('zh') === 0) {
-      if (/hant|-tw|-hk|-mo/.test(t)) return 'zh-Hant';
-      return 'zh-Hans';
-    }
+    var t = String(tag).toLowerCase().replace(/_/g, '-');
+    for (var i = 0; i < LANGS.length; i++) if (LANGS[i].toLowerCase() === t) return LANGS[i];
+    var base = t.split('-')[0];
+    if (base === 'zh') return /hant|-tw|-hk|-mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
+    for (var j = 0; j < LANGS.length; j++) if (LANGS[j].toLowerCase().split('-')[0] === base) return LANGS[j];
     return null;
   }
   var params = new URLSearchParams(location.search);
@@ -39,9 +39,10 @@
     for (var i = 0; i < prefs.length && !lang; i++) lang = normalize(prefs[i]);
   }
   if (!lang) lang = 'en';
+  var rtl = RTL.indexOf(lang) >= 0;
   document.documentElement.lang = lang;
+  document.documentElement.dir = rtl ? 'rtl' : 'ltr';
 
-  var S = window.SITE;
   function tr(obj) {
     if (obj == null) return '';
     if (typeof obj === 'string') return obj;
@@ -176,7 +177,7 @@
       '<section class="card"><h2>' + esc(ui('whyTitle')) + '</h2><ul class="bullets">' +
       S.benefits.map(function (b) { return '<li>' + esc(tr(b)) + '</li>'; }).join('') +
       '</ul></section>' +
-      '<p><a href="' + href('index.html') + '">← ' + esc(ui('allGames')) + '</a></p></main>';
+      '<p><a href="' + href('index.html') + '">' + (rtl ? '→ ' : '← ') + esc(ui('allGames')) + '</a></p></main>';
   }
 
   /** Privacy / support: sections of { h, p: [paragraphs], list?: [items] } per language. */
@@ -186,7 +187,7 @@
       return (s.h ? '<h2>' + esc(s.h) + '</h2>' : '') +
         (s.p || []).map(function (p) { return '<p>' + linkify(esc(p)) + '</p>'; }).join('') +
         (s.list ? '<ul class="bullets">' + s.list.map(function (li) { return '<li>' + linkify(esc(li)) + '</li>'; }).join('') + '</ul>' : '') +
-        (s.link ? '<p><a href="' + href(s.link) + '">' + esc(ui(s.link === 'privacy/' ? 'navPrivacy' : 'navSupport')) + ' →</a></p>' : '');
+        (s.link ? '<p><a href="' + href(s.link) + '">' + esc(ui(s.link === 'privacy/' ? 'navPrivacy' : 'navSupport')) + (rtl ? ' ←' : ' →') + '</a></p>' : '');
     }).join('');
     return '<main class="wrap"><section class="hero" style="padding-bottom:8px"><h1>' + esc(tr(doc.title)) + '</h1>' +
       (doc.updated ? '<p class="meta">' + esc(ui('updated')) + ' ' + esc(tr(doc.updated)) + '</p>' : '') +
