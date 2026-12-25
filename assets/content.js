@@ -1559,7 +1559,6 @@ window.SITE = {
   },
   {
    "id": "chinese-checkers",
-   "hub": false,
    "name": {
     "en": "Chinese Checkers",
     "zh-Hans": "跳棋",
@@ -2015,7 +2014,6 @@ window.SITE = {
   },
   {
    "id": "makruk",
-   "hub": false,
    "name": {
     "en": "Makruk",
     "zh-Hans": "泰国象棋",
