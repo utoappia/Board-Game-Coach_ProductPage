@@ -1,7 +1,8 @@
 # Board Game Coach — product site
 
-Static website for the Board Game Coach apps, served by GitHub Pages. No build
-step: plain HTML, CSS and JavaScript.
+Static website for the Board Game Coach apps, served by GitHub Pages. Plain
+HTML, CSS and JavaScript with a tiny zero-dependency Node build step
+(`scripts/build.cjs`) that runs automatically on deploy.
 
 | Page | Path |
 | --- | --- |
@@ -24,8 +25,15 @@ internal links keep it, and the menu in the header sets it. Game names come from
 
 ## Editing
 
-- **Texts and games:** `assets/content.js` (`window.SITE`). Every text has all
-  27 languages (`node --test tests/privacy.test.cjs` checks).
+- **Texts and games:** `assets/content.js` (`window.SITE`) is the single source
+  of truth. Every text has all 27 languages (`node --test tests/privacy.test.cjs`
+  checks). At deploy time `node scripts/build.cjs` splits `assets/content.js`
+  into per-language JSON packs (`_site/assets/i18n/<lang>.json`, ~7–10 KB gzip
+  each), pre-renders all 19 pages × 27 languages (`/` for English, `/<lang>/`
+  for the other 26) with inlined CSS, canonical/`hreflang` links, Open Graph,
+  JSON-LD, `sitemap.xml` and `robots.txt` (base URL defaults to
+  `https://utoappia.github.io/Board-Game-Coach_ProductPage/`, override with
+  `SITE_URL=...`), and omits the 700 KB `content.js` from `_site/`.
 - **Store links:** on iOS every game links only to the hub app, Board Game Coach
   (`hubAppStore`); we market the hub on iOS. A game's own `appStore` (Go, Four in
   a Row, Reversi) stays on the store for its existing users but is not linked, unless
@@ -33,15 +41,24 @@ internal links keep it, and the menu in the header sets it. Game names come from
   shows two pills, Apple and Android: green where the game is out, grey where it is
   not yet. A game on neither store shows "Coming soon", or "Planned" with
   `"status": "planned"`.
-- **Rendering:** `assets/app.js` fills each page shell (`<body data-page="…">`).
+- **Rendering:** `assets/app.js` fills each page shell (`<body data-page="…">`),
+  hydrates pre-rendered English pages without fetching JSON, and swaps in
+  `assets/i18n/<lang>.json` for non-English visitors.
 - **Look:** `assets/style.css` (light and dark, follows the device).
 - **A new game page:** copy `go/index.html` to `<id>/index.html`, change
   `data-game` and the `<title>`, add the game to `SITE.games`, and its icon to
-  `assets/icons/<id>.jpg` (384×384, from the app's 1024 px icon:
-  `sips -s format jpeg -s formatOptions 82 -z 384 384 icon.png --out <id>.jpg`; or a `tile` character).
+  `assets/icons/<id>.webp` (320×320, from the app's 1024 px icon:
+  `cwebp -q 85 -m 6 -resize 320 320 icon.png -o <id>.webp`; or a `tile` character).
 - **Privacy policy changes:** edit `SITE.privacy` in all 27 languages and
   update `SITE.privacy.updated`.
 
+## Preview and test locally
 
-Preview locally: `python3 -m http.server` in this folder, then open
-http://localhost:8000.
+```sh
+node scripts/build.cjs
+node --test tests/privacy.test.cjs
+python3 -m http.server -d _site
+```
+
+Then open http://localhost:8000 (or `python3 -m http.server` in the repo root
+to preview directly against `assets/content.js` without building).
